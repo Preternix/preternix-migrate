@@ -1,0 +1,1 @@
+Plain text files are not scanned: apify/instagram-scraper stays as written here.

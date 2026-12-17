@@ -1,0 +1,66 @@
+{
+  "name": "preternix-migrate",
+  "version": "2.0.0",
+  "description": "Scan code and workflows for Apify Actor references, compare costs using bundled Store prices and preview changes to Actor IDs and output columns offline.",
+  "type": "module",
+  "types": "./lib/index.d.mts",
+  "bin": {
+    "preternix-migrate": "./bin/preternix-migrate.mjs"
+  },
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.mts",
+      "default": "./lib/index.mjs"
+    },
+    "./compat": {
+      "types": "./compat/preternix_compat.d.mts",
+      "default": "./compat/preternix_compat.mjs"
+    }
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "compat/",
+    "data/",
+    "preternix_migrate.py",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "node --check bin/preternix-migrate.mjs && node --input-type=module -e \"import 'preternix-migrate'; import 'preternix-migrate/compat';\"",
+    "prepack": "npm run build",
+    "test": "node --test tests/*.test.mjs && python3 -m unittest discover -s tests -p 'test_*.py'",
+    "test:node": "node --test tests/*.test.mjs",
+    "test:python": "python3 -m unittest discover -s tests -p 'test_*.py'",
+    "check:data": "python3 tools/build_data.py --check"
+  },
+  "keywords": [
+    "apify",
+    "apify-actor",
+    "web-scraping",
+    "migration",
+    "google-maps-scraper",
+    "instagram-scraper",
+    "tiktok-scraper",
+    "youtube-scraper",
+    "linkedin-jobs-scraper",
+    "reddit-scraper",
+    "amazon-scraper",
+    "facebook-scraper",
+    "n8n",
+    "make"
+  ],
+  "author": "Preternix",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DeepMine-Research/preternix-migrate.git"
+  },
+  "homepage": "https://github.com/DeepMine-Research/preternix-migrate#readme",
+  "bugs": {
+    "url": "https://github.com/DeepMine-Research/preternix-migrate/issues"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "TikTok trends and Meta ads to Sheets",
+  "flow": [
+    {
+      "id": 1,
+      "module": "apify:runActor",
+      "version": 1,
+      "parameters": { "__IMTCONN__": 1 },
+      "mapper": {
+        "actorId": "GdWCkxBtKWOsKjdch",
+        "input": "{\"hashtags\":[\"skincare\"],\"resultsPerPage\":100,\"oldestPostDateUnified\":\"14 days\"}",
+        "build": "latest"
+      }
+    },
+    {
+      "id": 2,
+      "module": "apify:runActor",
+      "version": 1,
+      "parameters": { "__IMTCONN__": 1 },
+      "mapper": {
+        "actorId": "XtaWFhbtfxyzqrFmd",
+        "input": "{\"urls\":[{\"url\":\"https://www.facebook.com/ads/library/?q=running%20shoes\"}],\"limitPerSource\":200,\"scrapePageAds.period\":\"last7d\"}"
+      }
+    }
+  ],
+  "metadata": { "version": 1, "scenario": { "roundtrips": 1 } }
+}

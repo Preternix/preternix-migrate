@@ -1,0 +1,1011 @@
+{
+ "version": "2.0.0",
+ "pricesCheckedAt": "2026-12-17T03:06:09Z",
+ "rivals": [
+  {
+   "rival": "compass/crawler-google-places",
+   "rivalApifyName": "compass/crawler-google-places",
+   "rivalId": "nwua9Gu5YrADL7ZDj",
+   "platform": "Google Maps",
+   "target": "deepmine/google-maps-scraper",
+   "targetId": "tCSAxbHnQ5BBxJOFK",
+   "pair": "compass-crawler-google-places",
+   "noun": "place",
+   "rivalPrimaryEvent": "place-scraped",
+   "rivalUnit": "place",
+   "rivalRowsPerUnit": 1,
+   "rivalMemoryMbytes": 4096,
+   "rivalPlatformUsageExtra": false,
+   "startEvents": [
+    {
+     "event": "apify-actor-start",
+     "perGb": true
+    }
+   ],
+   "addons": [
+    {
+     "event": "place-details-scraped",
+     "triggers": [
+      {
+       "option": "scrapePlaceDetailPage",
+       "when": "truthy"
+      },
+      {
+       "option": "maxReviews",
+       "when": "truthy"
+      },
+      {
+       "option": "maxImages",
+       "when": "truthy"
+      }
+     ],
+     "count": "any",
+     "always": false,
+     "likeForLike": 1,
+     "paidPlansOnly": false,
+     "preternix": "Included: scrapePlaceDetailPage is on by default"
+    },
+    {
+     "event": "contact-details-scraped",
+     "triggers": [
+      {
+       "option": "scrapeContacts",
+       "when": "truthy"
+      }
+     ],
+     "count": "any",
+     "always": false,
+     "likeForLike": 1,
+     "paidPlansOnly": false,
+     "preternix": "Included: scrapeContacts is on by default"
+    },
+    {
+     "event": "filter-applied",
+     "triggers": [
+      {
+       "option": "categoryFilterWords",
+       "when": "truthy"
+      },
+      {
+       "option": "searchMatching",
+       "when": "notIn",
+       "values": [
+        "all"
+       ]
+      },
+      {
+       "option": "placeMinimumStars",
+       "when": "truthy"
+      },
+      {
+       "option": "website",
+       "when": "notIn",
+       "values": [
+        "allPlaces"
+       ]
+      },
+      {
+       "option": "skipClosedPlaces",
+       "when": "truthy"
+      }
+     ],
+     "count": "each",
+     "always": false,
+     "likeForLike": 1,
+     "paidPlansOnly": false,
+     "preternix": "Included: category, name match, rating, website and closed-place filters"
+    }
+   ],
+   "otherCharges": [
+    {
+     "event": "social-profile-scraped",
+     "per": "social profile",
+     "preternix": "Included: enrichSocialProfiles"
+    },
+    {
+     "event": "review-scraped",
+     "per": "review",
+     "preternix": "Included: up to 15 reviews per place"
+    },
+    {
+     "event": "image-scraped",
+     "per": "image",
+     "preternix": "Included: up to 100 photos per place"
+    },
+    {
+     "event": "lead-scraped",
+     "per": "lead",
+     "preternix": "Not offered"
+    },
+    {
+     "event": "lead-email-verified",
+     "per": "verified email",
+     "preternix": "Not offered (verifyEmails checks format and mail domain only)"
+    },
+    {
+     "event": "competitor-analyzed",
+     "per": "competitor",
+     "preternix": "Not offered"
+    }
+   ],
+   "targetOptionalEvents": []
+  },
+  {
+   "rival": "lukaskrivka/google-maps-with-contact-details",
+   "rivalApifyName": "lukaskrivka/google-maps-with-contact-details",
+   "rivalId": "WnMxbsRLNbPeYL6ge",
+   "platform": "Google Maps",
+   "target": "deepmine/google-maps-scraper",
+   "targetId": "tCSAxbHnQ5BBxJOFK",
+   "pair": "lukaskrivka-google-maps-with-contact-details",
+   "noun": "place",
+   "rivalPrimaryEvent": "place-scraped",
+   "rivalUnit": "place",
+   "rivalRowsPerUnit": 1,
+   "rivalMemoryMbytes": 1024,
+   "rivalPlatformUsageExtra": false,
+   "startEvents": [
+    {
+     "event": "apify-actor-start",
+     "perGb": true
+    }
+   ],
+   "addons": [
+    {
+     "event": "place-details-scraped",
+     "triggers": [
+      {
+       "option": "scrapePlaceDetailPage",
+       "when": "truthy"
+      }
+     ],
+     "count": "any",
+     "always": false,
+     "likeForLike": 1,
+     "paidPlansOnly": false,
+     "preternix": "Included: scrapePlaceDetailPage is on by default"
+    },
+    {
+     "event": "contact-details-scraped",
+     "triggers": [],
+     "count": "any",
+     "always": true,
+     "likeForLike": 1,
+     "paidPlansOnly": false,
+     "preternix": "Included: scrapeContacts is on by default"
+    },
+    {
+     "event": "filter-applied",
+     "triggers": [
+      {
+       "option": "categoryFilterWords",
+       "when": "truthy"
+      },
+      {
+       "option": "searchMatching",
+       "when": "notIn",
+       "values": [
+        "all"
+       ]
+      },
+      {
+       "option": "placeMinimumStars",
+       "when": "truthy"
+      },
+      {
+       "option": "website",
+       "when": "notIn",
+       "values": [
+        "allPlaces"
+       ]
+      },
+      {
+       "option": "skipClosedPlaces",
+       "when": "truthy"
+      }
+     ],
+     "count": "each",
+     "always": false,
+     "likeForLike": 0,
+     "paidPlansOnly": false,
+     "preternix": "Included: category, name match, rating, website and closed-place filters"
+    }
+   ],
+   "otherCharges": [
+    {
+     "event": "social-profile-scraped",
+     "per": "social profile",
+     "preternix": "Included: enrichSocialProfiles"
+    },
+    {
+     "event": "lead-scraped",
+     "per": "lead",
+     "preternix": "Not offered"
+    },
+    {
+     "event": "lead-email-verified",
+     "per": "verified email",
+     "preternix": "Not offered (verifyEmails checks format and mail domain only)"
+    }
+   ],
+   "targetOptionalEvents": []
+  },
+  {
+   "rival": "compass/google-maps-reviews-scraper",
+   "rivalApifyName": "compass/Google-Maps-Reviews-Scraper",
+   "rivalId": "Xb8osYTtOjlsgI6k9",
+   "platform": "Google Maps",
+   "target": "deepmine/google-maps-reviews-scraper",
+   "targetId": "ncYI1IULrE3QcWDZj",
+   "pair": "compass-google-maps-reviews-scraper",
+   "noun": "review",
+   "rivalPrimaryEvent": "review-scraped",
+   "rivalUnit": "review",
+   "rivalRowsPerUnit": 1,
+   "rivalMemoryMbytes": 512,
+   "rivalPlatformUsageExtra": false,
+   "startEvents": [
+    {
+     "event": "apify-actor-start",
+     "perGb": true
+    }
+   ],
+   "addons": [],
+   "otherCharges": [],
+   "targetOptionalEvents": []
+  },
+  {
+   "rival": "apify/instagram-scraper",
+   "rivalApifyName": "apify/instagram-scraper",
+   "rivalId": "shu8hvrXbJbY3Eb9W",
+   "platform": "Instagram",
+   "target": "deepmine/instagram-scraper",
+   "targetId": "wUmOKV5HV0IaQ4r4d",
+   "pair": "apify-instagram-scraper",
+   "noun": "result",
+   "rivalPrimaryEvent": "result",
+   "rivalUnit": "result",
+   "rivalRowsPerUnit": 1,
+   "rivalMemoryMbytes": 1024,
+   "rivalPlatformUsageExtra": false,
+   "startEvents": [],
+   "addons": [],
+   "otherCharges": [],
+   "targetOptionalEvents": []
+  },
+  {
+   "rival": "apify/instagram-reel-scraper",
+   "rivalApifyName": "apify/instagram-reel-scraper",
+   "rivalId": "xMc5Ga1oCONPmWJIa",
+   "platform": "Instagram",
+   "target": "deepmine/instagram-reels-search",
+   "targetId": "snzcjRT2aFXVctn7N",
+   "pair": "apify-instagram-reel-scraper",
+   "noun": "reel",
+   "rivalPrimaryEvent": "reel",
+   "rivalUnit": "reel",
+   "rivalRowsPerUnit": 1,
+   "rivalMemoryMbytes": 1024,
+   "rivalPlatformUsageExtra": false,
+   "startEvents": [
+    {
+     "event": "actor-start",
+     "perGb": false
+    }
+   ],
+   "addons": [
+    {
+     "event": "shares-count",
+     "triggers": [
+      {
+       "option": "includeSharesCount",
+       "when": "truthy"
+      }
+     ],
+     "count": "any",
+     "always": false,
+     "likeForLike": 0,
+     "paidPlansOnly": true,
+     "preternix": "Included: every row has shareCount"
+    }
+   ],
+   "otherCharges": [
+    {
+     "event": "transcript",
+     "per": "audio minute",
+     "preternix": "Included: includeTranscript"
+    },
+    {
+     "event": "video-download",
+     "per": "MB downloaded",
+     "preternix": "Not offered: every row has a videoUrl link"
+    }
+   ],
+   "targetOptionalEvents": []
+  },
+  {
+   "rival": "apify/instagram-profile-scraper",
+   "rivalApifyName": "apify/instagram-profile-scraper",
+   "rivalId": "dSCLg0C3YEZ83HzYX",
+   "platform": "Instagram",
+   "target": "deepmine/instagram-profile-scraper",
+   "targetId": "1KZWzXLQKCUEM7zyC",
+   "pair": "apify-instagram-profile-scraper",
+   "noun": "profile",
+   "rivalPrimaryEvent": "profile",
+   "rivalUnit": "profile",
+   "rivalRowsPerUnit": 1,
+   "rivalMemoryMbytes": 1024,
+   "rivalPlatformUsageExtra": false,
+   "startEvents": [],
+   "addons": [],
+   "otherCharges": [
+    {
+     "event": "about-account",
+     "per": "profile",
+     "preternix": "Not offered (date joined and country of origin)"
+    }
+   ],
+   "targetOptionalEvents": []
+  },
+  {
+   "rival": "clockworks/tiktok-scraper",
+   "rivalApifyName": "clockworks/tiktok-scraper",
+   "rivalId": "GdWCkxBtKWOsKjdch",
+   "platform": "TikTok",
+   "target": "deepmine/tiktok-scraper",
+   "targetId": "vWLDh80tLmggRWba3",
+   "pair": "clockworks-tiktok-scraper",
+   "noun": "video",
+   "rivalPrimaryEvent": "result",
+   "rivalUnit": "video",
+   "rivalRowsPerUnit": 1,
+   "rivalMemoryMbytes": 4096,
+   "rivalPlatformUsageExtra": false,
+   "startEvents": [
+    {
+     "event": "actor-start",
+     "perGb": false
+    }
+   ],
+   "addons": [
+    {
+     "event": "filter-applied",
+     "triggers": [
+      {
+       "option": "oldestPostDateUnified",
+       "when": "truthy"
+      },
+      {
+       "option": "newestPostDate",
+       "when": "truthy"
+      },
+      {
+       "option": "videoSearchDateFilter",
+       "when": "notIn",
+       "values": [
+        "ALL_TIME"
+       ]
+      }
+     ],
+     "count": "any",
+     "always": false,
+     "likeForLike": 1,
+     "paidPlansOnly": false,
+     "preternix": "Included: postedAfter, postedBefore and datePosted"
+    },
+    {
+     "event": "popularity-filter-applied",
+     "triggers": [
+      {
+       "option": "leastDiggs",
+       "when": "truthy"
+      },
+      {
+       "option": "mostDiggs",
+       "when": "truthy"
+      }
+     ],
+     "count": "any",
+     "always": false,
+     "likeForLike": 0,
+     "paidPlansOnly": false,
+     "preternix": "Included: minLikes and maxLikes"
+    },
+    {
+     "event": "mobile-filter-sorting-applied",
+     "triggers": [
+      {
+       "option": "videoSearchSorting",
+       "when": "notIn",
+       "values": [
+        "MOST_RELEVANT"
+       ]
+      }
+     ],
+     "count": "any",
+     "always": false,
+     "likeForLike": 0,
+     "paidPlansOnly": false,
+     "preternix": "Included: sortOrder"
+    }
+   ],
+   "otherCharges": [
+    {
+     "event": "video-download",
+     "per": "video",
+     "preternix": "Depends on the Actor version: every row has a videoUrl link"
+    },
+    {
+     "event": "scrape-as-in-country",
+     "per": "result",
+     "preternix": "Included: proxyCountryCode"
+    },
+    {
+     "event": "comment-dataset-item",
+     "per": "comment",
+     "preternix": "Included: maxCommentsPerVideo"
+    },
+    {
+     "event": "follower-dataset-item",
+     "per": "follower",
+     "preternix": "Not offered"
+    },
+    {
+     "event": "transcription-minute",
+     "per": "video minute",
+     "preternix": "Not offered (TikTok subtitles are included)"
+    },
+    {
+     "event": "ai-video-description",
+     "per": "video second",
+     "preternix": "Not offered"
+    },
+    {
+     "event": "ai-video-summary",
+     "per": "video second",
+     "preternix": "Not offered"
+    }
+   ],
+   "targetOptionalEvents": []
+  },
+  {
+   "rival": "xmolodtsov/tiktok-search-scraper",
+   "rivalApifyName": "xmolodtsov/tiktok-search-scraper",
+   "rivalId": "9ClZjZnyfJM6H05Uf",
+   "platform": "TikTok",
+   "target": "deepmine/tiktok-search-api",
+   "targetId": "1SpIR6vF0cL8oUfaU",
+   "pair": "xmolodtsov-tiktok-search-scraper",
+   "noun": "video",
+   "rivalPrimaryEvent": "apify-default-dataset-item",
+   "rivalUnit": "video",
+   "rivalRowsPerUnit": 1,
+   "rivalMemoryMbytes": 512,
+   "rivalPlatformUsageExtra": false,
+   "startEvents": [],
+   "addons": [
+    {
+     "event": "popularity-filter",
+     "triggers": [
+      {
+       "option": "minLikes",
+       "when": "truthy"
+      },
+      {
+       "option": "maxLikes",
+       "when": "truthy"
+      },
+      {
+       "option": "minPlays",
+       "when": "truthy"
+      },
+      {
+       "option": "maxPlays",
+       "when": "truthy"
+      }
+     ],
+     "count": "any",
+     "always": false,
+     "likeForLike": 0,
+     "paidPlansOnly": true,
+     "preternix": "Included: minLikes, maxLikes, minPlays and maxPlays"
+    },
+    {
+     "event": "search-sorting",
+     "triggers": [
+      {
+       "option": "serverSideSorting",
+       "when": "notIn",
+       "values": [
+        "OFF"
+       ]
+      }
+     ],
+     "count": "any",
+     "always": false,
+     "likeForLike": 0,
+     "paidPlansOnly": true,
+     "preternix": "Included: sortOrder mostLikes"
+    },
+    {
+     "event": "creator-search-result",
+     "triggers": [
+      {
+       "option": "searchMode",
+       "when": "notIn",
+       "values": [
+        "VIDEOS"
+       ]
+      }
+     ],
+     "count": "any",
+     "always": false,
+     "likeForLike": 0,
+     "paidPlansOnly": true,
+     "preternix": "Included: searchMode creators at the same row price"
+    }
+   ],
+   "otherCharges": [
+    {
+     "event": "comment",
+     "per": "comment",
+     "preternix": "Included: commentsPerPost, up to 100"
+    },
+    {
+     "event": "author-profile",
+     "per": "creator",
+     "preternix": "Included: includeAuthorProfile"
+    },
+    {
+     "event": "transcript",
+     "per": "transcript",
+     "preternix": "Included: includeTranscripts"
+    },
+    {
+     "event": "video-download-540p",
+     "per": "video",
+     "preternix": "Not offered"
+    },
+    {
+     "event": "video-download-720p",
+     "per": "video",
+     "preternix": "Not offered"
+    },
+    {
+     "event": "video-download-1080p",
+     "per": "video",
+     "preternix": "Not offered"
+    },
+    {
+     "event": "country-targeting",
+     "per": "result",
+     "preternix": "Not offered"
+    }
+   ],
+   "targetOptionalEvents": []
+  },
+  {
+   "rival": "clockworks/tiktok-comments-scraper",
+   "rivalApifyName": "clockworks/tiktok-comments-scraper",
+   "rivalId": "BDec00yAmCm1QbMEI",
+   "platform": "TikTok",
+   "target": "deepmine/tiktok-comments-scraper",
+   "targetId": "ta2wlC3ylMM9Gio8v",
+   "pair": "clockworks-tiktok-comments-scraper",
+   "noun": "comment",
+   "rivalPrimaryEvent": "result",
+   "rivalUnit": "comment",
+   "rivalRowsPerUnit": 1,
+   "rivalMemoryMbytes": 4096,
+   "rivalPlatformUsageExtra": false,
+   "startEvents": [],
+   "addons": [],
+   "otherCharges": [],
+   "targetOptionalEvents": []
+  },
+  {
+   "rival": "streamers/youtube-scraper",
+   "rivalApifyName": "streamers/youtube-scraper",
+   "rivalId": "h7sDV53CddomktSi5",
+   "platform": "YouTube",
+   "target": "deepmine/youtube-scraper",
+   "targetId": "5VwXmeTWZgeo0fxXf",
+   "pair": "streamers-youtube-scraper",
+   "noun": "video",
+   "rivalPrimaryEvent": "result",
+   "rivalUnit": "video",
+   "rivalRowsPerUnit": 1,
+   "rivalMemoryMbytes": 1024,
+   "rivalPlatformUsageExtra": false,
+   "startEvents": [],
+   "addons": [
+    {
+     "event": "date-filter",
+     "triggers": [
+      {
+       "option": "oldestPostDate",
+       "when": "truthy"
+      }
+     ],
+     "count": "any",
+     "always": false,
+     "likeForLike": 1,
+     "paidPlansOnly": false,
+     "preternix": "Included: oldestPostDate and newestPostDate"
+    }
+   ],
+   "otherCharges": [
+    {
+     "event": "ai-video-description",
+     "per": "video",
+     "preternix": "Not offered"
+    },
+    {
+     "event": "ai-video-summary",
+     "per": "video",
+     "preternix": "Not offered"
+    },
+    {
+     "event": "transcribeMinute",
+     "per": "video minute",
+     "preternix": "Not offered (YouTube subtitles are included)"
+    }
+   ],
+   "targetOptionalEvents": []
+  },
+  {
+   "rival": "pintostudio/youtube-transcript-scraper",
+   "rivalApifyName": "pintostudio/youtube-transcript-scraper",
+   "rivalId": "faVsWy9VTSNVIhWpR",
+   "platform": "YouTube",
+   "target": "deepmine/youtube-transcript-scraper",
+   "targetId": "OWaOXhgz5ctv4lyHA",
+   "pair": "pintostudio-youtube-transcript-scraper",
+   "noun": "transcript",
+   "rivalPrimaryEvent": "apify-default-dataset-item",
+   "rivalUnit": "transcript",
+   "rivalRowsPerUnit": 1,
+   "rivalMemoryMbytes": 1024,
+   "rivalPlatformUsageExtra": false,
+   "startEvents": [],
+   "addons": [],
+   "otherCharges": [],
+   "targetOptionalEvents": []
+  },
+  {
+   "rival": "curious_coder/linkedin-jobs-scraper",
+   "rivalApifyName": "curious_coder/linkedin-jobs-scraper",
+   "rivalId": "hKByXkMQaC5Qt9UMN",
+   "platform": "LinkedIn",
+   "target": "deepmine/linkedin-jobs-search",
+   "targetId": "0IXbIKrdAJaQ1rQVM",
+   "pair": "curious-coder-linkedin-jobs-scraper",
+   "noun": "job",
+   "rivalPrimaryEvent": "apify-default-dataset-item",
+   "rivalUnit": "job",
+   "rivalRowsPerUnit": 1,
+   "rivalMemoryMbytes": 512,
+   "rivalPlatformUsageExtra": false,
+   "startEvents": [
+    {
+     "event": "apify-actor-start",
+     "perGb": true
+    }
+   ],
+   "addons": [],
+   "otherCharges": [],
+   "targetOptionalEvents": []
+  },
+  {
+   "rival": "valig/linkedin-jobs-scraper",
+   "rivalApifyName": "valig/linkedin-jobs-scraper",
+   "rivalId": "RIGGeqD6RqKmlVoQU",
+   "platform": "LinkedIn",
+   "target": "deepmine/linkedin-jobs-search",
+   "targetId": "0IXbIKrdAJaQ1rQVM",
+   "pair": "valig-linkedin-jobs-scraper",
+   "noun": "job",
+   "rivalPrimaryEvent": "apify-default-dataset-item",
+   "rivalUnit": "job",
+   "rivalRowsPerUnit": 1,
+   "rivalMemoryMbytes": 1024,
+   "rivalPlatformUsageExtra": false,
+   "startEvents": [
+    {
+     "event": "apify-actor-start",
+     "perGb": true
+    }
+   ],
+   "addons": [],
+   "otherCharges": [],
+   "targetOptionalEvents": []
+  },
+  {
+   "rival": "trudax/reddit-scraper-lite",
+   "rivalApifyName": "trudax/reddit-scraper-lite",
+   "rivalId": "oAuCIx3ItNrs2okjQ",
+   "platform": "Reddit",
+   "target": "deepmine/reddit-scraper",
+   "targetId": "avf0RUdxmNzcfNrQL",
+   "pair": "trudax-reddit-scraper-lite",
+   "noun": "result",
+   "rivalPrimaryEvent": "result",
+   "rivalUnit": "result",
+   "rivalRowsPerUnit": 1,
+   "rivalMemoryMbytes": 1024,
+   "rivalPlatformUsageExtra": true,
+   "startEvents": [],
+   "addons": [],
+   "otherCharges": [],
+   "targetOptionalEvents": []
+  },
+  {
+   "rival": "automation-lab/reddit-scraper",
+   "rivalApifyName": "automation-lab/reddit-scraper",
+   "rivalId": "aYMxR9AqRjxmgzcwB",
+   "platform": "Reddit",
+   "target": "deepmine/reddit-scraper",
+   "targetId": "avf0RUdxmNzcfNrQL",
+   "pair": "automation-lab-reddit-scraper",
+   "noun": "post",
+   "rivalPrimaryEvent": "post",
+   "rivalUnit": "post",
+   "rivalRowsPerUnit": 1,
+   "rivalMemoryMbytes": 512,
+   "rivalPlatformUsageExtra": false,
+   "startEvents": [
+    {
+     "event": "start",
+     "perGb": false
+    }
+   ],
+   "addons": [],
+   "otherCharges": [
+    {
+     "event": "comment",
+     "per": "comment",
+     "preternix": "Comment rows are billed at the same one row price"
+    }
+   ],
+   "targetOptionalEvents": []
+  },
+  {
+   "rival": "junglee/amazon-crawler",
+   "rivalApifyName": "junglee/Amazon-crawler",
+   "rivalId": "BG3WDrGdteHgZgbPK",
+   "platform": "Amazon",
+   "target": "deepmine/amazon-scraper",
+   "targetId": "GsN8igy4o34xIpKM8",
+   "pair": "junglee-amazon-crawler",
+   "noun": "product",
+   "rivalPrimaryEvent": "result",
+   "rivalUnit": "product",
+   "rivalRowsPerUnit": 1,
+   "rivalMemoryMbytes": 4096,
+   "rivalPlatformUsageExtra": false,
+   "startEvents": [],
+   "addons": [],
+   "otherCharges": [
+    {
+     "event": "offer",
+     "per": "offer",
+     "preternix": "Included: offer data is in the product price"
+    },
+    {
+     "event": "seller",
+     "per": "seller",
+     "preternix": "Included: seller data is in the product price"
+    },
+    {
+     "event": "deliveryLocation",
+     "per": "delivery location",
+     "preternix": "Included: countryCode and zipCode"
+    }
+   ],
+   "targetOptionalEvents": []
+  },
+  {
+   "rival": "apify/facebook-posts-scraper",
+   "rivalApifyName": "apify/facebook-posts-scraper",
+   "rivalId": "KoJrdxJCTtpon81KY",
+   "platform": "Facebook",
+   "target": "deepmine/facebook-posts-scraper",
+   "targetId": "XGivOUAkUfVQgA5h9",
+   "pair": "apify-facebook-posts-scraper",
+   "noun": "post",
+   "rivalPrimaryEvent": "post",
+   "rivalUnit": "post",
+   "rivalRowsPerUnit": 1,
+   "rivalMemoryMbytes": 4096,
+   "rivalPlatformUsageExtra": false,
+   "startEvents": [
+    {
+     "event": "actor-start",
+     "perGb": false
+    }
+   ],
+   "addons": [
+    {
+     "event": "filter-applied",
+     "triggers": [
+      {
+       "option": "onlyPostsNewerThan",
+       "when": "truthy"
+      },
+      {
+       "option": "onlyPostsOlderThan",
+       "when": "truthy"
+      }
+     ],
+     "count": "any",
+     "always": false,
+     "likeForLike": 1,
+     "paidPlansOnly": false,
+     "preternix": "Included: onlyPostsNewerThan and onlyPostsOlderThan"
+    }
+   ],
+   "otherCharges": [],
+   "targetOptionalEvents": [
+    "comment"
+   ]
+  },
+  {
+   "rival": "apify/facebook-comments-scraper",
+   "rivalApifyName": "apify/facebook-comments-scraper",
+   "rivalId": "us5srxAYnsrkgUv2v",
+   "platform": "Facebook",
+   "target": "deepmine/facebook-comments-scraper",
+   "targetId": "zr30S8WDFvgRPbIBF",
+   "pair": "apify-facebook-comments-scraper",
+   "noun": "comment",
+   "rivalPrimaryEvent": "comment",
+   "rivalUnit": "comment",
+   "rivalRowsPerUnit": 1,
+   "rivalMemoryMbytes": 4096,
+   "rivalPlatformUsageExtra": false,
+   "startEvents": [
+    {
+     "event": "actor-start",
+     "perGb": false
+    }
+   ],
+   "addons": [
+    {
+     "event": "filter-applied",
+     "triggers": [
+      {
+       "option": "onlyCommentsNewerThan",
+       "when": "truthy"
+      }
+     ],
+     "count": "any",
+     "always": false,
+     "likeForLike": 0,
+     "paidPlansOnly": false,
+     "preternix": "Included: onlyCommentsNewerThan"
+    }
+   ],
+   "otherCharges": [],
+   "targetOptionalEvents": []
+  },
+  {
+   "rival": "curious_coder/facebook-ads-library-scraper",
+   "rivalApifyName": "curious_coder/facebook-ads-library-scraper",
+   "rivalId": "XtaWFhbtfxyzqrFmd",
+   "platform": "Meta Ad Library",
+   "target": "deepmine/meta-ad-library",
+   "targetId": "wzZZyjZ3cBiGxpCix",
+   "pair": "curious-coder-facebook-ads-library-scraper",
+   "noun": "ad",
+   "rivalPrimaryEvent": "apify-default-dataset-item",
+   "rivalUnit": "ad",
+   "rivalRowsPerUnit": 1,
+   "rivalMemoryMbytes": 512,
+   "rivalPlatformUsageExtra": false,
+   "startEvents": [
+    {
+     "event": "apify-actor-start",
+     "perGb": true
+    }
+   ],
+   "addons": [],
+   "otherCharges": [],
+   "targetOptionalEvents": []
+  },
+  {
+   "rival": "apify/google-search-scraper",
+   "rivalApifyName": "apify/google-search-scraper",
+   "rivalId": "nFJndFXA5zjCTuudP",
+   "platform": "Google Search",
+   "target": "deepmine/google-search-scraper",
+   "targetId": "uc5ZtP1Rj3ehlCb5K",
+   "pair": "apify-google-search-scraper",
+   "noun": "search result",
+   "rivalPrimaryEvent": "search-page-scraped",
+   "rivalUnit": "results page",
+   "rivalRowsPerUnit": 10,
+   "rivalMemoryMbytes": 512,
+   "rivalPlatformUsageExtra": false,
+   "startEvents": [
+    {
+     "event": "apify-actor-start",
+     "perGb": true
+    }
+   ],
+   "addons": [],
+   "otherCharges": [
+    {
+     "event": "ai-overview-scraped",
+     "per": "page with an AI Overview",
+     "preternix": "Included: includeAiOverview"
+    },
+    {
+     "event": "ads-scraped",
+     "per": "page with ads",
+     "preternix": "Included: ads come back when Google shows them"
+    },
+    {
+     "event": "ai-mode-result-scraped",
+     "per": "AI Mode answer",
+     "preternix": "Not offered"
+    },
+    {
+     "event": "perplexity-ai-result-scraped",
+     "per": "Perplexity answer",
+     "preternix": "Not offered"
+    },
+    {
+     "event": "chatgpt-result-scraped",
+     "per": "ChatGPT answer",
+     "preternix": "Not offered"
+    },
+    {
+     "event": "copilot-result-scraped",
+     "per": "Copilot answer",
+     "preternix": "Not offered"
+    },
+    {
+     "event": "gemini-result-scraped",
+     "per": "Gemini answer",
+     "preternix": "Not offered"
+    },
+    {
+     "event": "lead-scraped",
+     "per": "lead",
+     "preternix": "Not offered"
+    },
+    {
+     "event": "lead-email-verified",
+     "per": "verified email",
+     "preternix": "Not offered"
+    },
+    {
+     "event": "website-content-scraped",
+     "per": "page",
+     "preternix": "Not offered"
+    }
+   ],
+   "targetOptionalEvents": []
+  }
+ ],
+ "ours": [
+  "deepmine/amazon-scraper",
+  "deepmine/facebook-comments-scraper",
+  "deepmine/facebook-posts-scraper",
+  "deepmine/google-maps-reviews-scraper",
+  "deepmine/google-maps-scraper",
+  "deepmine/google-search-scraper",
+  "deepmine/instagram-profile-scraper",
+  "deepmine/instagram-reels-search",
+  "deepmine/instagram-scraper",
+  "deepmine/linkedin-jobs-search",
+  "deepmine/meta-ad-library",
+  "deepmine/reddit-scraper",
+  "deepmine/tiktok-comments-scraper",
+  "deepmine/tiktok-scraper",
+  "deepmine/tiktok-search-api",
+  "deepmine/youtube-scraper",
+  "deepmine/youtube-transcript-scraper"
+ ]
+}

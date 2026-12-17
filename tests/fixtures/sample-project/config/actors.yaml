@@ -1,0 +1,8 @@
+amazon:
+  actor: junglee/Amazon-crawler
+  maxItemsPerStartUrl: 100
+transcripts:
+  actor: pintostudio/youtube-transcript-scraper
+  targetLanguage: en
+experimental:
+  actor: deepmine/some-future-actor

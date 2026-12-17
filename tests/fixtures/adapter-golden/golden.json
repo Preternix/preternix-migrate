@@ -1,0 +1,3280 @@
+{
+ "apify-instagram-reel-scraper": {
+  "deepmine/instagram-reels-search": {
+   "ourInput": {
+    "profiles": [
+     "natgeo"
+    ],
+    "reelUrls": [
+     "https://www.instagram.com/reel/DX7lzTOJ1p6/"
+    ],
+    "maxReelsPerProfile": 30,
+    "skipTrialReels": false,
+    "onlyPostsNewerThan": "2026-11-01",
+    "skipPinnedPosts": true,
+    "includeTranscript": false
+   },
+   "ourInputWarnings": [
+    {
+     "field": "includeSharesCount",
+     "reason": "Share counts are already in every row as shareCount, at no extra charge."
+    }
+   ],
+   "rivalInputBack": {
+    "username": [
+     "natgeo",
+     "https://www.instagram.com/reel/DX7lzTOJ1p6/"
+    ],
+    "resultsLimit": 30,
+    "skipTrialReels": false,
+    "onlyPostsNewerThan": "2026-11-01",
+    "skipPinnedPosts": true,
+    "includeTranscript": false
+   },
+   "rivalInputBackWarnings": []
+  },
+  "rivalRows": [
+   {
+    "caption": "Morning espresso routine at our Madrid cafe #coffee #madrid @baristaclub",
+    "shortCode": "DUnidRJgrb6",
+    "fbLikeCount": null,
+    "sponsors": null,
+    "locationName": "Madrid, Spain",
+    "locationId": "234646414",
+    "isCommentsDisabled": false,
+    "videoUrl": "https://scontent.cdninstagram.com/o1/v/t16/f2/m69/reel_3830181552961271546.mp4",
+    "images": [
+     "https://scontent.cdninstagram.com/v/t51.82787-15/frame_1.jpg"
+    ],
+    "productType": "clips",
+    "isPinned": false,
+    "id": "3830181552961271546",
+    "type": "Video",
+    "url": "https://www.instagram.com/reel/DUnidRJgrb6/",
+    "hashtags": [
+     "coffee",
+     "madrid"
+    ],
+    "mentions": [
+     "baristaclub"
+    ],
+    "commentsCount": 46,
+    "likesCount": 262,
+    "videoPlayCount": 17909,
+    "igPlayCount": 17909,
+    "reshareCount": 31,
+    "sharesCount": 31,
+    "timestamp": "2026-02-11T12:35:54.000Z",
+    "displayUrl": "https://scontent.cdninstagram.com/v/t51.82787-15/cover_3830181552961271546.jpg",
+    "dimensionsHeight": 1920,
+    "dimensionsWidth": 1080,
+    "videoDuration": 9.9,
+    "ownerUsername": "cafe_demo_madrid",
+    "ownerFullName": "Cafe Demo Madrid",
+    "ownerId": "40710608011",
+    "ownerProfilePicUrl": "https://scontent.cdninstagram.com/v/t51.82787-19/cafe_demo_madrid.jpg",
+    "paidPartnership": false,
+    "coauthorProducers": null,
+    "taggedUsers": [
+     {
+      "username": "baristaclub",
+      "id": "38031423246",
+      "full_name": "Barista Club",
+      "is_verified": false,
+      "profile_pic_url": "https://scontent.cdninstagram.com/v/t51.2885-19/baristaclub.jpg"
+     }
+    ],
+    "musicInfo": {
+     "artist_name": "cafe_demo_madrid",
+     "song_name": "Original audio",
+     "uses_original_audio": true,
+     "audio_id": "2022490711103959"
+    },
+    "searchTerm": "espresso"
+   },
+   {
+    "caption": "Three latte art mistakes",
+    "shortCode": "DQabc123xyz",
+    "id": "3711000000000000001",
+    "type": "Video",
+    "url": "https://www.instagram.com/reel/DQabc123xyz/",
+    "hashtags": [],
+    "mentions": [],
+    "commentsCount": 12,
+    "likesCount": 410,
+    "videoPlayCount": 5120,
+    "igPlayCount": 5120,
+    "timestamp": "2026-12-01T07:00:00.000Z",
+    "displayUrl": "https://scontent.cdninstagram.com/v/t51.82787-15/cover_3711000000000000001.jpg",
+    "dimensionsHeight": 1280,
+    "dimensionsWidth": 720,
+    "videoDuration": 21.4,
+    "ownerUsername": "latte_lab_demo",
+    "ownerFullName": "Latte Lab",
+    "ownerId": "51000000002",
+    "taggedUsers": null,
+    "musicInfo": {
+     "artist_name": "Studio Trio",
+     "song_name": "Coffee Shop Jazz",
+     "uses_original_audio": false,
+     "audio_id": null
+    },
+    "searchTerm": "latte art"
+   }
+  ],
+  "mergeRows": [
+   {
+    "cover": "https://scontent.cdninstagram.com/v/t51.82787-15/cover_3830181552961271546.jpg",
+    "caption": "Morning espresso routine at our Madrid cafe #coffee #madrid @baristaclub",
+    "captionSnippet": "Morning espresso routine at our Madrid cafe #coffee…",
+    "authorUsername": "cafe_demo_madrid",
+    "authorFullName": "Cafe Demo Madrid",
+    "reelUrl": "https://www.instagram.com/reel/DUnidRJgrb6/",
+    "authorVerified": true,
+    "authorFollowers": 62782,
+    "plays": 17909,
+    "views": 447,
+    "likes": 262,
+    "comments": 46,
+    "fbLikeCount": null,
+    "durationSeconds": 9.9,
+    "mediaType": "reel",
+    "productType": "clips",
+    "postedAt": "2026-02-11T12:35:54Z",
+    "isPinned": false,
+    "rank": 1,
+    "audioTitle": "Original audio",
+    "audioArtist": "cafe_demo_madrid",
+    "isOriginalAudio": true,
+    "locationName": "Madrid, Spain",
+    "taggedUsers": [
+     {
+      "username": "baristaclub",
+      "id": "38031423246",
+      "fullName": "Barista Club",
+      "profilePicUrl": "https://scontent.cdninstagram.com/v/t51.2885-19/baristaclub.jpg",
+      "isVerified": false
+     }
+    ],
+    "collaborators": null,
+    "isPaidPartnership": false,
+    "sponsors": null,
+    "hashtags": [
+     "coffee",
+     "madrid"
+    ],
+    "mentions": [
+     "baristaclub"
+    ],
+    "hasHiddenLikes": false,
+    "isCommentsDisabled": false,
+    "latitude": 40.436316,
+    "longitude": -3.686231,
+    "videoWidth": 1080,
+    "videoHeight": 1920,
+    "videoUrl": "https://scontent.cdninstagram.com/o1/v/t16/f2/m69/reel_3830181552961271546.mp4",
+    "images": [
+     "https://scontent.cdninstagram.com/v/t51.82787-15/frame_1.jpg"
+    ],
+    "authorAvatar": "https://scontent.cdninstagram.com/v/t51.82787-19/cafe_demo_madrid.jpg",
+    "authorProfileUrl": "https://www.instagram.com/cafe_demo_madrid/",
+    "keyword": "espresso",
+    "topic": "espresso",
+    "matchedTerms": [
+     "espresso"
+    ],
+    "shortCode": "DUnidRJgrb6",
+    "reelId": "3830181552961271546",
+    "audioId": "2022490711103959",
+    "locationId": "234646414",
+    "authorId": "40710608011",
+    "scrapedAt": "2026-12-15T21:44:11Z",
+    "shareCount": 31,
+    "authorIsPrivate": false,
+    "id": "3830181552961271546",
+    "type": "Video",
+    "url": "https://www.instagram.com/reel/DUnidRJgrb6/",
+    "commentsCount": 46,
+    "likesCount": 262,
+    "videoPlayCount": 17909,
+    "igPlayCount": 17909,
+    "reshareCount": 31,
+    "sharesCount": 31,
+    "timestamp": "2026-02-11T12:35:54.000Z",
+    "displayUrl": "https://scontent.cdninstagram.com/v/t51.82787-15/cover_3830181552961271546.jpg",
+    "dimensionsHeight": 1920,
+    "dimensionsWidth": 1080,
+    "videoDuration": 9.9,
+    "ownerUsername": "cafe_demo_madrid",
+    "ownerFullName": "Cafe Demo Madrid",
+    "ownerId": "40710608011",
+    "ownerProfilePicUrl": "https://scontent.cdninstagram.com/v/t51.82787-19/cafe_demo_madrid.jpg",
+    "paidPartnership": false,
+    "coauthorProducers": null,
+    "musicInfo": {
+     "artist_name": "cafe_demo_madrid",
+     "song_name": "Original audio",
+     "uses_original_audio": true,
+     "audio_id": "2022490711103959"
+    },
+    "searchTerm": "espresso"
+   },
+   {
+    "cover": "https://scontent.cdninstagram.com/v/t51.82787-15/cover_3711000000000000001.jpg",
+    "caption": "Three latte art mistakes",
+    "authorUsername": "latte_lab_demo",
+    "authorFullName": "Latte Lab",
+    "reelUrl": "https://www.instagram.com/reel/DQabc123xyz/",
+    "plays": 5120,
+    "views": null,
+    "likes": 410,
+    "comments": 12,
+    "durationSeconds": 21.4,
+    "mediaType": "video",
+    "postedAt": "2026-12-01T08:00:00+01:00",
+    "audioTitle": "Coffee Shop Jazz",
+    "audioArtist": "Studio Trio",
+    "isOriginalAudio": false,
+    "taggedUsers": null,
+    "hashtags": null,
+    "mentions": null,
+    "videoWidth": 720,
+    "videoHeight": 1280,
+    "shortCode": "DQabc123xyz",
+    "reelId": "3711000000000000001",
+    "audioId": null,
+    "authorId": "51000000002",
+    "keyword": "latte art",
+    "scrapedAt": "2026-12-15T21:44:12Z",
+    "id": "3711000000000000001",
+    "type": "Video",
+    "url": "https://www.instagram.com/reel/DQabc123xyz/",
+    "commentsCount": 12,
+    "likesCount": 410,
+    "videoPlayCount": 5120,
+    "igPlayCount": 5120,
+    "timestamp": "2026-12-01T07:00:00.000Z",
+    "displayUrl": "https://scontent.cdninstagram.com/v/t51.82787-15/cover_3711000000000000001.jpg",
+    "dimensionsHeight": 1280,
+    "dimensionsWidth": 720,
+    "videoDuration": 21.4,
+    "ownerUsername": "latte_lab_demo",
+    "ownerFullName": "Latte Lab",
+    "ownerId": "51000000002",
+    "musicInfo": {
+     "artist_name": "Studio Trio",
+     "song_name": "Coffee Shop Jazz",
+     "uses_original_audio": false,
+     "audio_id": null
+    },
+    "searchTerm": "latte art"
+   }
+  ],
+  "ourRowsFromRival": [
+   {
+    "caption": "This is your sign to take care of your scalp #ad #haircare",
+    "shortCode": "DX7lzTOJ1p6",
+    "sponsors": [
+     {
+      "id": "23818608",
+      "username": "brand_demo"
+     }
+    ],
+    "isCommentsDisabled": false,
+    "videoUrl": "https://scontent.cdninstagram.com/o1/v/t16/f2/m86/DX7lzTOJ1p6.mp4",
+    "audioUrl": "https://scontent.cdninstagram.com/o1/v/t2/f2/m78/DX7lzTOJ1p6.m4a",
+    "images": [],
+    "firstComment": "Yes to scalp care!!",
+    "latestComments": [],
+    "inputUrl": "https://www.instagram.com/reel/DX7lzTOJ1p6/",
+    "productType": "clips",
+    "alt": null,
+    "reelId": "3889868956217334394",
+    "mediaType": "reel",
+    "reelUrl": "https://www.instagram.com/p/DX7lzTOJ1p6/",
+    "hashtags": [
+     "ad",
+     "haircare"
+    ],
+    "mentions": [
+     "brand_demo"
+    ],
+    "comments": 24,
+    "likes": 286,
+    "plays": 10977,
+    "postedAt": "2026-05-04T21:05:19Z",
+    "cover": "https://scontent.cdninstagram.com/v/t51.82787-15/display_DX7lzTOJ1p6.jpg",
+    "videoHeight": 1918,
+    "videoWidth": 1080,
+    "durationSeconds": 51.151,
+    "authorUsername": "demo_creator",
+    "authorFullName": "Demo Creator",
+    "authorId": "186358627",
+    "isPaidPartnership": true,
+    "taggedUsers": [
+     {
+      "username": "brand_demo",
+      "id": "23818608",
+      "fullName": "Brand Demo",
+      "isVerified": true,
+      "profilePicUrl": "https://scontent.cdninstagram.com/v/t51.82787-19/brand_demo.jpg"
+     }
+    ],
+    "audioArtist": "demo_creator",
+    "audioTitle": "Original audio",
+    "isOriginalAudio": true,
+    "audioId": "27294574066813295"
+   }
+  ],
+  "mergeOurRowsFromRival": [
+   {
+    "inputUrl": "https://www.instagram.com/reel/DX7lzTOJ1p6/",
+    "id": "3889868956217334394",
+    "type": "Video",
+    "shortCode": "DX7lzTOJ1p6",
+    "caption": "This is your sign to take care of your scalp #ad #haircare",
+    "hashtags": [
+     "ad",
+     "haircare"
+    ],
+    "mentions": [
+     "brand_demo"
+    ],
+    "url": "https://www.instagram.com/p/DX7lzTOJ1p6/",
+    "commentsCount": 24,
+    "firstComment": "Yes to scalp care!!",
+    "latestComments": [],
+    "dimensionsHeight": 1918,
+    "dimensionsWidth": 1080,
+    "displayUrl": "https://scontent.cdninstagram.com/v/t51.82787-15/display_DX7lzTOJ1p6.jpg",
+    "images": [],
+    "videoUrl": "https://scontent.cdninstagram.com/o1/v/t16/f2/m86/DX7lzTOJ1p6.mp4",
+    "audioUrl": "https://scontent.cdninstagram.com/o1/v/t2/f2/m78/DX7lzTOJ1p6.m4a",
+    "alt": null,
+    "likesCount": 286,
+    "videoPlayCount": 10977,
+    "timestamp": "2026-05-04T21:05:19.000Z",
+    "childPosts": [],
+    "ownerFullName": "Demo Creator",
+    "ownerUsername": "demo_creator",
+    "ownerId": "186358627",
+    "productType": "clips",
+    "videoDuration": 51.151,
+    "paidPartnership": true,
+    "sponsors": [
+     {
+      "id": "23818608",
+      "username": "brand_demo"
+     }
+    ],
+    "taggedUsers": [
+     {
+      "full_name": "Brand Demo",
+      "id": "23818608",
+      "is_verified": true,
+      "profile_pic_url": "https://scontent.cdninstagram.com/v/t51.82787-19/brand_demo.jpg",
+      "username": "brand_demo"
+     }
+    ],
+    "musicInfo": {
+     "artist_name": "demo_creator",
+     "song_name": "Original audio",
+     "uses_original_audio": true,
+     "should_mute_audio": false,
+     "should_mute_audio_reason": "",
+     "audio_id": "27294574066813295"
+    },
+    "isCommentsDisabled": false,
+    "reelId": "3889868956217334394",
+    "mediaType": "reel",
+    "reelUrl": "https://www.instagram.com/p/DX7lzTOJ1p6/",
+    "comments": 24,
+    "likes": 286,
+    "plays": 10977,
+    "postedAt": "2026-05-04T21:05:19Z",
+    "cover": "https://scontent.cdninstagram.com/v/t51.82787-15/display_DX7lzTOJ1p6.jpg",
+    "videoHeight": 1918,
+    "videoWidth": 1080,
+    "durationSeconds": 51.151,
+    "authorUsername": "demo_creator",
+    "authorFullName": "Demo Creator",
+    "authorId": "186358627",
+    "isPaidPartnership": true,
+    "audioArtist": "demo_creator",
+    "audioTitle": "Original audio",
+    "isOriginalAudio": true,
+    "audioId": "27294574066813295"
+   }
+  ]
+ },
+ "apify-instagram-scraper": {
+  "deepmine/instagram-scraper": {
+   "ourInput": {
+    "directUrls": [
+     "https://www.instagram.com/natgeo/"
+    ],
+    "resultsType": "posts",
+    "resultsLimit": 50,
+    "onlyPostsNewerThan": "2 weeks",
+    "searchType": "hashtag",
+    "searchLimit": 1,
+    "addParentData": false
+   },
+   "ourInputWarnings": [],
+   "rivalInputBack": {
+    "directUrls": [
+     "https://www.instagram.com/natgeo/"
+    ],
+    "resultsType": "posts",
+    "resultsLimit": 50,
+    "onlyPostsNewerThan": "2 weeks",
+    "searchType": "hashtag",
+    "searchLimit": 1,
+    "addParentData": false
+   },
+   "rivalInputBackWarnings": []
+  },
+  "rivalRows": [
+   {
+    "caption": "Into the canyon at sunrise #travel",
+    "commentsCount": 1204,
+    "dimensionsHeight": 1920,
+    "dimensionsWidth": 1080,
+    "displayUrl": "https://scontent.cdninstagram.com/v/t51.2885-15/DAbC123dEf4.jpg",
+    "firstComment": "Breathtaking",
+    "hashtags": [
+     "travel"
+    ],
+    "id": "3601234567890123456",
+    "images": [],
+    "inputUrl": "https://www.instagram.com/natgeo/",
+    "isPinned": false,
+    "latestComments": [],
+    "likesCount": 98211,
+    "mentions": [],
+    "musicInfo": {
+     "artist_name": "natgeo",
+     "song_name": "Original audio",
+     "uses_original_audio": true,
+     "audio_id": "1234567890"
+    },
+    "ownerFullName": "National Geographic",
+    "ownerId": "787132",
+    "ownerUsername": "natgeo",
+    "productType": "clips",
+    "shortCode": "DAbC123dEf4",
+    "timestamp": "2026-12-10T15:00:01.000Z",
+    "type": "Video",
+    "url": "https://www.instagram.com/p/DAbC123dEf4/",
+    "videoDuration": 34.2,
+    "videoPlayCount": 1450032,
+    "videoUrl": "https://scontent.cdninstagram.com/o1/v/t16/DAbC123dEf4.mp4",
+    "igPlayCount": 1450032,
+    "sharesCount": 2210,
+    "reshareCount": 2210
+   },
+   {
+    "biography": "Taking our understanding of the world further.",
+    "externalUrl": "https://example.org/natgeo",
+    "followersCount": 280000000,
+    "followsCount": 150,
+    "fullName": "National Geographic",
+    "id": "787132",
+    "inputUrl": "https://www.instagram.com/natgeo/",
+    "isBusinessAccount": true,
+    "postsCount": 31000,
+    "private": false,
+    "url": "https://www.instagram.com/natgeo/",
+    "username": "natgeo",
+    "verified": true,
+    "website": "https://example.org/natgeo"
+   }
+  ],
+  "mergeRows": [
+   {
+    "inputUrl": "https://www.instagram.com/natgeo/",
+    "id": "3601234567890123456",
+    "type": "Video",
+    "shortCode": "DAbC123dEf4",
+    "caption": "Into the canyon at sunrise #travel",
+    "hashtags": [
+     "travel"
+    ],
+    "mentions": [],
+    "url": "https://www.instagram.com/p/DAbC123dEf4/",
+    "commentsCount": 1204,
+    "firstComment": "Breathtaking",
+    "latestComments": [],
+    "dimensionsHeight": 1920,
+    "dimensionsWidth": 1080,
+    "displayUrl": "https://scontent.cdninstagram.com/v/t51.2885-15/DAbC123dEf4.jpg",
+    "images": [],
+    "videoUrl": "https://scontent.cdninstagram.com/o1/v/t16/DAbC123dEf4.mp4",
+    "likesCount": 98211,
+    "videoPlayCount": 1450032,
+    "videoViewCount": 802113,
+    "shares": 2210,
+    "timestamp": "2026-12-10T15:00:01.000Z",
+    "ownerFullName": "National Geographic",
+    "ownerUsername": "natgeo",
+    "ownerId": "787132",
+    "productType": "clips",
+    "videoDuration": 34.2,
+    "musicInfo": {
+     "artist_name": "natgeo",
+     "song_name": "Original audio",
+     "uses_original_audio": true,
+     "audio_id": "1234567890"
+    },
+    "isPinned": false,
+    "aiLabel": null,
+    "engagementRate": 0.0034,
+    "scrapedAt": "2026-12-15T10:00:00Z",
+    "igPlayCount": 1450032,
+    "sharesCount": 2210,
+    "reshareCount": 2210
+   },
+   {
+    "inputUrl": "https://www.instagram.com/natgeo/",
+    "id": "787132",
+    "username": "natgeo",
+    "url": "https://www.instagram.com/natgeo/",
+    "fullName": "National Geographic",
+    "biography": "Taking our understanding of the world further.",
+    "externalUrl": "https://example.org/natgeo",
+    "followersCount": 280000000,
+    "followsCount": 150,
+    "verified": true,
+    "private": false,
+    "postsCount": 31000,
+    "isBusinessAccount": true,
+    "website": "https://example.org/natgeo"
+   }
+  ],
+  "ourRowsFromRival": [
+   {
+    "caption": "Into the canyon at sunrise #travel",
+    "commentsCount": 1204,
+    "hashtags": [
+     "travel"
+    ],
+    "id": "3601234567890123456",
+    "inputUrl": "https://www.instagram.com/natgeo/",
+    "likesCount": 98211,
+    "ownerUsername": "natgeo",
+    "shortCode": "DAbC123dEf4",
+    "timestamp": "2026-12-10T15:00:01.000Z",
+    "type": "Video",
+    "url": "https://www.instagram.com/p/DAbC123dEf4/",
+    "videoPlayCount": 1450032,
+    "shares": 2210
+   }
+  ],
+  "mergeOurRowsFromRival": [
+   {
+    "inputUrl": "https://www.instagram.com/natgeo/",
+    "id": "3601234567890123456",
+    "type": "Video",
+    "shortCode": "DAbC123dEf4",
+    "caption": "Into the canyon at sunrise #travel",
+    "hashtags": [
+     "travel"
+    ],
+    "url": "https://www.instagram.com/p/DAbC123dEf4/",
+    "commentsCount": 1204,
+    "likesCount": 98211,
+    "videoPlayCount": 1450032,
+    "igPlayCount": 1450032,
+    "sharesCount": 2210,
+    "timestamp": "2026-12-10T15:00:01.000Z",
+    "ownerUsername": "natgeo",
+    "shares": 2210
+   }
+  ]
+ },
+ "clockworks-tiktok-scraper": {
+  "deepmine/tiktok-scraper": {
+   "ourInput": {
+    "startUrls": [
+     "https://www.tiktok.com/@nasa/video/7713960753941712142"
+    ],
+    "resultsPerInput": 100,
+    "profileSections": [
+     "videos"
+    ],
+    "postedAfter": "30 days",
+    "minLikes": 1000,
+    "sortOrder": "mostLikes",
+    "datePosted": "thisWeek",
+    "maxCommentsPerVideo": 15,
+    "includeSubtitles": true,
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "hashtags": [
+     "fitness"
+    ],
+    "profiles": [
+     "nasa"
+    ],
+    "profileSorting": "latest",
+    "excludePinnedPosts": false
+   },
+   "ourInputWarnings": [
+    {
+     "field": "commentsPerPost",
+     "reason": "maxCommentsPerVideo was already set, so commentsPerPost was not used."
+    },
+    {
+     "field": "shouldDownloadAvatars",
+     "reason": "Avatar files are not stored. authorMeta.avatar holds the link."
+    }
+   ],
+   "rivalInputBack": {
+    "postURLs": [
+     "https://www.tiktok.com/@nasa/video/7713960753941712142"
+    ],
+    "resultsPerPage": 100,
+    "profileScrapeSections": [
+     "videos"
+    ],
+    "oldestPostDateUnified": "30 days",
+    "leastDiggs": 1000,
+    "videoSearchSorting": "MOST_LIKED",
+    "videoSearchDateFilter": "PAST_WEEK",
+    "topLevelCommentsPerPost": 15,
+    "downloadSubtitlesOptions": "DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "hashtags": [
+     "fitness"
+    ],
+    "profiles": [
+     "nasa"
+    ],
+    "profileSorting": "latest",
+    "excludePinnedPosts": false
+   },
+   "rivalInputBackWarnings": []
+  },
+  "rivalRows": [
+   {
+    "isAd": false,
+    "isPinned": null,
+    "isSponsored": false,
+    "hasTikTokShopProduct": false,
+    "isAiGenerated": false,
+    "id": "7713960753941712142",
+    "text": "Garlic lemon chicken thighs #dinner #recipe",
+    "textLanguage": "en",
+    "createTime": 1796046459,
+    "createTimeISO": "2026-11-30T13:47:39.000Z",
+    "webVideoUrl": "https://www.tiktok.com/@demokitchen/video/7713960753941712142",
+    "locationCreated": "US",
+    "authorMeta": {
+     "id": "6682112346221167621",
+     "name": "demokitchen",
+     "profileUrl": "https://www.tiktok.com/@demokitchen",
+     "nickName": "The Demo Kitchen",
+     "verified": true,
+     "signature": "Recipes every day",
+     "bioLink": null,
+     "originalAvatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/demokitchen.jpeg",
+     "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/demokitchen.jpeg",
+     "privateAccount": false,
+     "ttSeller": false,
+     "following": 2203,
+     "friends": null,
+     "fans": 8600000,
+     "heart": 267800000,
+     "video": 2256,
+     "digg": 7882
+    },
+    "musicMeta": {
+     "musicName": "original sound",
+     "musicAuthor": "The Demo Kitchen",
+     "musicOriginal": true,
+     "playUrl": "https://v19.tiktokcdn-us.com/sound_7713960760598760206.mp3",
+     "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/sound_cover.jpeg",
+     "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/sound_cover.jpeg",
+     "musicId": "7713960760598760206",
+     "musicAlbum": null
+    },
+    "mediaUrls": [],
+    "videoMeta": {
+     "height": 1280,
+     "width": 720,
+     "duration": 64,
+     "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/cover_7713960753941712142.jpeg",
+     "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/cover_7713960753941712142.jpeg",
+     "definition": "720p",
+     "format": "mp4",
+     "subtitleLinks": [
+      {
+       "language": "eng-US",
+       "downloadLink": "https://v16m-webapp.tiktokcdn-us.com/subtitle_eng.vtt",
+       "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/subtitle_eng.vtt",
+       "source": "ASR"
+      }
+     ],
+     "downloadAddr": "https://www.tiktok.com/aweme/v1/play/?file_id=7713960753941712142"
+    },
+    "diggCount": 137700,
+    "shareCount": 15200,
+    "playCount": 1700000,
+    "collectCount": 72820,
+    "commentCount": 358,
+    "repostCount": 0,
+    "detailedMentions": [
+     {
+      "id": "6800000000000000001",
+      "name": "chefpal",
+      "profileUrl": "https://www.tiktok.com/@chefpal",
+      "secUid": "MS4wLjABAAAAchefpal"
+     }
+    ],
+    "isSlideshow": false,
+    "hashtags": [
+     {
+      "name": "dinner"
+     },
+     {
+      "name": "recipe"
+     }
+    ],
+    "mentions": [
+     "@chefpal"
+    ],
+    "input": "https://www.tiktok.com/@demokitchen/video/7713960753941712142",
+    "submittedVideoUrl": "https://www.tiktok.com/@demokitchen/video/7713960753941712142"
+   },
+   {
+    "id": "7600000000000000002",
+    "text": "Sunday reset routine",
+    "createTime": 1797239700,
+    "createTimeISO": "2026-12-14T09:15:00.000Z",
+    "webVideoUrl": "https://www.tiktok.com/@demo_slides/photo/7600000000000000002",
+    "locationCreated": "GB",
+    "authorMeta": {
+     "id": "7000000000000000002",
+     "name": "demo_slides",
+     "profileUrl": "https://www.tiktok.com/@demo_slides",
+     "nickName": "Demo Slides",
+     "fans": 9100
+    },
+    "musicMeta": {
+     "musicName": "Calm Piano"
+    },
+    "mediaUrls": [],
+    "videoMeta": {
+     "duration": 0,
+     "subtitleLinks": []
+    },
+    "diggCount": 310,
+    "shareCount": 2,
+    "playCount": 2400,
+    "collectCount": 15,
+    "commentCount": 4,
+    "repostCount": 0,
+    "detailedMentions": [],
+    "isSlideshow": true,
+    "hashtags": [],
+    "mentions": [],
+    "input": "sundayreset",
+    "searchHashtag": {
+     "name": "sundayreset"
+    },
+    "slideshowImageLinks": [
+     {
+      "tiktokLink": "https://p16-sign.tiktokcdn-us.com/photo_1.jpeg",
+      "downloadLink": "https://p16-sign.tiktokcdn-us.com/photo_1.jpeg"
+     },
+     {
+      "tiktokLink": "https://p16-sign.tiktokcdn-us.com/photo_2.jpeg",
+      "downloadLink": "https://p16-sign.tiktokcdn-us.com/photo_2.jpeg"
+     }
+    ],
+    "locationMeta": {
+     "address": "London W2 2UH",
+     "city": "London",
+     "locationName": "Hyde Park",
+     "locationId": "22535796485731024"
+    }
+   }
+  ],
+  "mergeRows": [
+   {
+    "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/cover_7713960753941712142.jpeg",
+    "creatorName": "The Demo Kitchen",
+    "caption": "Garlic lemon chicken thighs #dinner #recipe",
+    "captionSnippet": "Garlic lemon chicken thighs #dinner #recipe",
+    "creator": "demokitchen",
+    "url": "https://www.tiktok.com/@demokitchen/video/7713960753941712142",
+    "creatorVerified": true,
+    "isPinned": null,
+    "isAd": false,
+    "plays": 1700000,
+    "likes": 137700,
+    "comments": 358,
+    "shares": 15200,
+    "saves": 72820,
+    "reposts": 0,
+    "followers": 8600000,
+    "durationSeconds": 64,
+    "postedAt": "2026-11-30T13:47:39Z",
+    "hashtags": [
+     "dinner",
+     "recipe"
+    ],
+    "mentions": [
+     "chefpal"
+    ],
+    "mentionedUsers": [
+     {
+      "userId": "6800000000000000001",
+      "username": "chefpal",
+      "profileUrl": "https://www.tiktok.com/@chefpal",
+      "secUid": "MS4wLjABAAAAchefpal"
+     }
+    ],
+    "music": "original sound",
+    "videoUrl": "https://www.tiktok.com/aweme/v1/play/?file_id=7713960753941712142",
+    "isPhotoPost": false,
+    "isAiGenerated": false,
+    "hasCaptions": true,
+    "captionLanguage": "en",
+    "country": "US",
+    "placeName": null,
+    "placeAddress": null,
+    "placeCity": null,
+    "width": 720,
+    "height": 1280,
+    "definition": "720p",
+    "format": "mp4",
+    "creatorAvatar": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/demokitchen.jpeg",
+    "creatorBio": "Recipes every day",
+    "creatorFollowing": 2203,
+    "creatorLikes": 267800000,
+    "creatorVideos": 2256,
+    "creatorPrivate": false,
+    "soundAuthor": "The Demo Kitchen",
+    "soundAlbum": null,
+    "soundIsOriginal": true,
+    "soundCover": "https://p16-common-sign.tiktokcdn-us.com/sound_cover.jpeg",
+    "soundAudioUrl": "https://v19.tiktokcdn-us.com/sound_7713960760598760206.mp3",
+    "videoId": "7713960753941712142",
+    "creatorId": "6682112346221167621",
+    "soundId": "7713960760598760206",
+    "poiId": null,
+    "hasTikTokShopProduct": false,
+    "subtitleLinks": [
+     {
+      "language": "eng-US",
+      "source": "Auto",
+      "downloadLink": "https://v16m-webapp.tiktokcdn-us.com/subtitle_eng.vtt"
+     }
+    ],
+    "creatorLikedVideos": 7882,
+    "creatorFriends": null,
+    "ttSeller": false,
+    "isSponsored": false,
+    "creatorBioLink": null,
+    "sourceType": "video",
+    "sourceInput": "https://www.tiktok.com/@demokitchen/video/7713960753941712142",
+    "scrapedAt": "2026-12-15T21:47:46Z",
+    "id": "7713960753941712142",
+    "text": "Garlic lemon chicken thighs #dinner #recipe",
+    "textLanguage": "en",
+    "createTime": 1796046459,
+    "createTimeISO": "2026-11-30T13:47:39.000Z",
+    "webVideoUrl": "https://www.tiktok.com/@demokitchen/video/7713960753941712142",
+    "locationCreated": "US",
+    "authorMeta": {
+     "id": "6682112346221167621",
+     "name": "demokitchen",
+     "profileUrl": "https://www.tiktok.com/@demokitchen",
+     "nickName": "The Demo Kitchen",
+     "verified": true,
+     "signature": "Recipes every day",
+     "bioLink": null,
+     "originalAvatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/demokitchen.jpeg",
+     "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/demokitchen.jpeg",
+     "privateAccount": false,
+     "ttSeller": false,
+     "following": 2203,
+     "friends": null,
+     "fans": 8600000,
+     "heart": 267800000,
+     "video": 2256,
+     "digg": 7882
+    },
+    "musicMeta": {
+     "musicName": "original sound",
+     "musicAuthor": "The Demo Kitchen",
+     "musicOriginal": true,
+     "playUrl": "https://v19.tiktokcdn-us.com/sound_7713960760598760206.mp3",
+     "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/sound_cover.jpeg",
+     "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/sound_cover.jpeg",
+     "musicId": "7713960760598760206",
+     "musicAlbum": null
+    },
+    "mediaUrls": [],
+    "videoMeta": {
+     "height": 1280,
+     "width": 720,
+     "duration": 64,
+     "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/cover_7713960753941712142.jpeg",
+     "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/cover_7713960753941712142.jpeg",
+     "definition": "720p",
+     "format": "mp4",
+     "subtitleLinks": [
+      {
+       "language": "eng-US",
+       "downloadLink": "https://v16m-webapp.tiktokcdn-us.com/subtitle_eng.vtt",
+       "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/subtitle_eng.vtt",
+       "source": "ASR"
+      }
+     ],
+     "downloadAddr": "https://www.tiktok.com/aweme/v1/play/?file_id=7713960753941712142"
+    },
+    "diggCount": 137700,
+    "shareCount": 15200,
+    "playCount": 1700000,
+    "collectCount": 72820,
+    "commentCount": 358,
+    "repostCount": 0,
+    "detailedMentions": [
+     {
+      "id": "6800000000000000001",
+      "name": "chefpal",
+      "profileUrl": "https://www.tiktok.com/@chefpal",
+      "secUid": "MS4wLjABAAAAchefpal"
+     }
+    ],
+    "isSlideshow": false,
+    "input": "https://www.tiktok.com/@demokitchen/video/7713960753941712142",
+    "submittedVideoUrl": "https://www.tiktok.com/@demokitchen/video/7713960753941712142"
+   },
+   {
+    "caption": "Sunday reset routine",
+    "creator": "demo_slides",
+    "creatorName": "Demo Slides",
+    "url": "https://www.tiktok.com/@demo_slides/photo/7600000000000000002",
+    "plays": 2400,
+    "likes": 310,
+    "comments": 4,
+    "shares": 2,
+    "saves": 15,
+    "reposts": 0,
+    "followers": 9100,
+    "durationSeconds": 0,
+    "postedAt": "2026-12-14T09:15:00Z",
+    "hashtags": null,
+    "mentions": null,
+    "mentionedUsers": null,
+    "music": "Calm Piano",
+    "isPhotoPost": true,
+    "photos": [
+     "https://p16-sign.tiktokcdn-us.com/photo_1.jpeg",
+     "https://p16-sign.tiktokcdn-us.com/photo_2.jpeg"
+    ],
+    "country": "GB",
+    "placeName": "Hyde Park",
+    "placeAddress": "London W2 2UH",
+    "placeCity": "London",
+    "poiId": "22535796485731024",
+    "videoId": "7600000000000000002",
+    "creatorId": "7000000000000000002",
+    "subtitleLinks": null,
+    "sourceType": "hashtag",
+    "sourceInput": "#sundayreset",
+    "id": "7600000000000000002",
+    "text": "Sunday reset routine",
+    "createTime": 1797239700,
+    "createTimeISO": "2026-12-14T09:15:00.000Z",
+    "webVideoUrl": "https://www.tiktok.com/@demo_slides/photo/7600000000000000002",
+    "locationCreated": "GB",
+    "authorMeta": {
+     "id": "7000000000000000002",
+     "name": "demo_slides",
+     "profileUrl": "https://www.tiktok.com/@demo_slides",
+     "nickName": "Demo Slides",
+     "fans": 9100
+    },
+    "musicMeta": {
+     "musicName": "Calm Piano"
+    },
+    "mediaUrls": [],
+    "videoMeta": {
+     "duration": 0,
+     "subtitleLinks": []
+    },
+    "diggCount": 310,
+    "shareCount": 2,
+    "playCount": 2400,
+    "collectCount": 15,
+    "commentCount": 4,
+    "repostCount": 0,
+    "detailedMentions": [],
+    "isSlideshow": true,
+    "input": "sundayreset",
+    "searchHashtag": {
+     "name": "sundayreset"
+    },
+    "slideshowImageLinks": [
+     {
+      "tiktokLink": "https://p16-sign.tiktokcdn-us.com/photo_1.jpeg",
+      "downloadLink": "https://p16-sign.tiktokcdn-us.com/photo_1.jpeg"
+     },
+     {
+      "tiktokLink": "https://p16-sign.tiktokcdn-us.com/photo_2.jpeg",
+      "downloadLink": "https://p16-sign.tiktokcdn-us.com/photo_2.jpeg"
+     }
+    ],
+    "locationMeta": {
+     "address": "London W2 2UH",
+     "city": "London",
+     "locationName": "Hyde Park",
+     "locationId": "22535796485731024"
+    }
+   }
+  ],
+  "ourRowsFromRival": [
+   {
+    "isAd": false,
+    "videoId": "7534061113365859586",
+    "caption": "Banana challenge #comeramabanana ",
+    "captionLanguage": "pt",
+    "postedAt": "2025-08-02T18:45:03Z",
+    "url": "https://www.tiktok.com/@demo_creator/video/7534061113365859586",
+    "creatorId": "6900000000000000003",
+    "creator": "demo_creator",
+    "creatorName": "Demo Creator",
+    "creatorVerified": false,
+    "creatorBio": "",
+    "followers": 120000,
+    "creatorLikes": 3400000,
+    "creatorVideos": 512,
+    "music": "som original",
+    "soundAuthor": "demo_sound",
+    "soundIsOriginal": true,
+    "soundId": "7534061200000000000",
+    "height": 1024,
+    "width": 576,
+    "durationSeconds": 16,
+    "cover": "https://p16-sign-va.tiktokcdn.com/cover.jpeg",
+    "subtitleLinks": [
+     {
+      "language": "por-PT",
+      "source": "Auto",
+      "downloadLink": "https://v16-webapp.tiktok.com/sub.vtt"
+     }
+    ],
+    "likes": 5344,
+    "shares": 701,
+    "plays": 55700,
+    "saves": 291,
+    "comments": 24,
+    "reposts": 3,
+    "hashtags": [
+     "comeramabanana"
+    ],
+    "mentions": [
+     "friend_demo"
+    ],
+    "sourceType": "hashtag",
+    "sourceInput": "comeramabanana"
+   }
+  ],
+  "mergeOurRowsFromRival": [
+   {
+    "id": "7534061113365859586",
+    "text": "Banana challenge #comeramabanana ",
+    "textLanguage": "pt",
+    "createTime": 1754160303,
+    "createTimeISO": "2025-08-02T18:45:03.000Z",
+    "webVideoUrl": "https://www.tiktok.com/@demo_creator/video/7534061113365859586",
+    "authorMeta": {
+     "id": "6900000000000000003",
+     "name": "demo_creator",
+     "nickName": "Demo Creator",
+     "verified": false,
+     "signature": "",
+     "avatar": "https://p16-sign-va.tiktokcdn.com/demo_creator.jpeg",
+     "fans": 120000,
+     "heart": 3400000,
+     "video": 512
+    },
+    "musicMeta": {
+     "musicName": "som original",
+     "musicAuthor": "demo_sound",
+     "musicOriginal": true,
+     "musicId": "7534061200000000000"
+    },
+    "videoMeta": {
+     "height": 1024,
+     "width": 576,
+     "duration": 16,
+     "coverUrl": "https://p16-sign-va.tiktokcdn.com/cover.jpeg",
+     "subtitleLinks": [
+      {
+       "language": "por-PT",
+       "downloadLink": "https://v16-webapp.tiktok.com/sub.vtt",
+       "tiktokLink": "https://v16-webapp.tiktok.com/sub.vtt",
+       "source": "ASR"
+      }
+     ]
+    },
+    "diggCount": 5344,
+    "shareCount": 701,
+    "playCount": 55700,
+    "commentCount": 24,
+    "collectCount": 291,
+    "repostCount": 3,
+    "hashtags": [
+     {
+      "name": "comeramabanana"
+     }
+    ],
+    "mentions": [
+     "@friend_demo"
+    ],
+    "isAd": false,
+    "input": "comeramabanana",
+    "searchHashtag": {
+     "name": "comeramabanana"
+    },
+    "videoId": "7534061113365859586",
+    "caption": "Banana challenge #comeramabanana ",
+    "captionLanguage": "pt",
+    "postedAt": "2025-08-02T18:45:03Z",
+    "url": "https://www.tiktok.com/@demo_creator/video/7534061113365859586",
+    "creatorId": "6900000000000000003",
+    "creator": "demo_creator",
+    "creatorName": "Demo Creator",
+    "creatorVerified": false,
+    "creatorBio": "",
+    "followers": 120000,
+    "creatorLikes": 3400000,
+    "creatorVideos": 512,
+    "music": "som original",
+    "soundAuthor": "demo_sound",
+    "soundIsOriginal": true,
+    "soundId": "7534061200000000000",
+    "height": 1024,
+    "width": 576,
+    "durationSeconds": 16,
+    "cover": "https://p16-sign-va.tiktokcdn.com/cover.jpeg",
+    "subtitleLinks": [
+     {
+      "language": "por-PT",
+      "source": "Auto",
+      "downloadLink": "https://v16-webapp.tiktok.com/sub.vtt"
+     }
+    ],
+    "likes": 5344,
+    "shares": 701,
+    "plays": 55700,
+    "saves": 291,
+    "comments": 24,
+    "reposts": 3,
+    "sourceType": "hashtag",
+    "sourceInput": "comeramabanana"
+   }
+  ]
+ },
+ "clockworks-tiktok-comments-scraper": {
+  "deepmine/tiktok-comments-scraper": {
+   "ourInput": {
+    "videos": [
+     "https://www.tiktok.com/@demokitchen/video/7713960753941712142"
+    ],
+    "maxCommentsPerVideo": 100,
+    "includeReplies": true,
+    "videosPerProfile": 5,
+    "profileSections": [
+     "videos"
+    ],
+    "postedAfter": "7 days",
+    "maxRepliesPerComment": 2,
+    "profileSorting": "latest",
+    "excludePinnedPosts": false
+   },
+   "ourInputWarnings": [],
+   "rivalInputBack": {
+    "postURLs": [
+     "https://www.tiktok.com/@demokitchen/video/7713960753941712142"
+    ],
+    "topLevelCommentsPerPost": 100,
+    "resultsPerPage": 5,
+    "profileScrapeSections": [
+     "videos"
+    ],
+    "oldestPostDateUnified": "7 days",
+    "maxRepliesPerComment": 2,
+    "profileSorting": "latest",
+    "excludePinnedPosts": false
+   },
+   "rivalInputBackWarnings": []
+  },
+  "rivalRows": [
+   {
+    "text": "This looks amazing @chefpal",
+    "mentions": [
+     "chefpal"
+    ],
+    "input": "https://www.tiktok.com/@demokitchen/video/7713960753941712142",
+    "cid": "7655354445920699138",
+    "createTime": 1782401117,
+    "createTimeISO": "2026-06-25T15:25:17.000Z",
+    "diggCount": 18421,
+    "replyCommentTotal": 82,
+    "uniqueId": "demo_commenter",
+    "uid": "7273821498598442017",
+    "avatarThumbnail": "https://p16-common-sign.tiktokcdn-us.com/avatar_ferky.jpeg",
+    "repliesToId": null,
+    "likedByAuthor": true,
+    "pinnedByAuthor": true,
+    "videoWebUrl": "https://www.tiktok.com/@demokitchen/video/7713960753941712142",
+    "submittedVideoUrl": "https://www.tiktok.com/@demokitchen/video/7713960753941712142",
+    "images": [],
+    "sticker": null,
+    "detailedMentions": [
+     {
+      "id": "6800000000000000001",
+      "name": "chefpal",
+      "profileUrl": "https://www.tiktok.com/@chefpal",
+      "secUid": "MS4wLjABAAAAchefpal"
+     }
+    ]
+   },
+   {
+    "text": "Agreed!",
+    "input": "https://www.tiktok.com/@demokitchen/video/7713960753941712142",
+    "cid": "7655400000000000001",
+    "createTime": 1782460800,
+    "createTimeISO": "2026-06-26T08:00:00.000Z",
+    "diggCount": 3,
+    "replyCommentTotal": 0,
+    "uniqueId": "reply_demo",
+    "uid": "7100000000000000009",
+    "repliesToId": "7655354445920699138",
+    "likedByAuthor": false,
+    "pinnedByAuthor": false,
+    "videoWebUrl": "https://www.tiktok.com/@demokitchen/video/7713960753941712142",
+    "submittedVideoUrl": "https://www.tiktok.com/@demokitchen/video/7713960753941712142",
+    "images": [
+     "https://p16-sign.tiktokcdn-us.com/comment_image.jpeg"
+    ],
+    "sticker": null
+   }
+  ],
+  "mergeRows": [
+   {
+    "commenterAvatar": "https://p16-common-sign.tiktokcdn-us.com/avatar_ferky.jpeg",
+    "commenterName": "Demo Commenter",
+    "text": "This looks amazing @chefpal",
+    "textSnippet": "This looks amazing @chefpal",
+    "commenterUsername": "demo_commenter",
+    "commenterUrl": "https://www.tiktok.com/@demo_commenter",
+    "videoUrl": "https://www.tiktok.com/@demokitchen/video/7713960753941712142",
+    "commentUrl": "https://www.tiktok.com/@demokitchen/video/7713960753941712142?share_comment_id=7655354445920699138",
+    "commentType": "Text",
+    "isReply": false,
+    "isPinned": true,
+    "isLikedByCreator": true,
+    "commenterVerified": false,
+    "likes": 18421,
+    "replies": 82,
+    "postedAt": "2026-06-25T15:25:17Z",
+    "postedAtTimestamp": 1782401117,
+    "rank": 1,
+    "language": "en",
+    "replyToUsername": null,
+    "mentions": [
+     "chefpal"
+    ],
+    "mentionedUsers": [
+     {
+      "userId": "6800000000000000001",
+      "username": "chefpal",
+      "profileUrl": "https://www.tiktok.com/@chefpal",
+      "secUid": "MS4wLjABAAAAchefpal"
+     }
+    ],
+    "hashtags": null,
+    "imageUrls": null,
+    "stickerUrl": null,
+    "commentId": "7655354445920699138",
+    "parentCommentId": null,
+    "replyToCommentId": null,
+    "commenterId": "7273821498598442017",
+    "videoId": "7713960753941712142",
+    "videoCaption": "Garlic lemon chicken thighs",
+    "input": "https://www.tiktok.com/@demokitchen/video/7713960753941712142",
+    "scrapedAt": "2026-12-15T17:20:50Z",
+    "cid": "7655354445920699138",
+    "createTime": 1782401117,
+    "createTimeISO": "2026-06-25T15:25:17.000Z",
+    "diggCount": 18421,
+    "replyCommentTotal": 82,
+    "uniqueId": "demo_commenter",
+    "uid": "7273821498598442017",
+    "avatarThumbnail": "https://p16-common-sign.tiktokcdn-us.com/avatar_ferky.jpeg",
+    "repliesToId": null,
+    "likedByAuthor": true,
+    "pinnedByAuthor": true,
+    "videoWebUrl": "https://www.tiktok.com/@demokitchen/video/7713960753941712142",
+    "submittedVideoUrl": "https://www.tiktok.com/@demokitchen/video/7713960753941712142",
+    "images": [],
+    "sticker": null,
+    "detailedMentions": [
+     {
+      "id": "6800000000000000001",
+      "name": "chefpal",
+      "profileUrl": "https://www.tiktok.com/@chefpal",
+      "secUid": "MS4wLjABAAAAchefpal"
+     }
+    ]
+   },
+   {
+    "commenterUsername": "reply_demo",
+    "text": "Agreed!",
+    "likes": 3,
+    "replies": 0,
+    "postedAt": "2026-06-26T08:00:00Z",
+    "postedAtTimestamp": 1782460800,
+    "isReply": true,
+    "isPinned": false,
+    "isLikedByCreator": false,
+    "commentId": "7655400000000000001",
+    "parentCommentId": "7655354445920699138",
+    "replyToCommentId": "7655354445920699138",
+    "commenterId": "7100000000000000009",
+    "videoUrl": "https://www.tiktok.com/@demokitchen/video/7713960753941712142",
+    "imageUrls": [
+     "https://p16-sign.tiktokcdn-us.com/comment_image.jpeg"
+    ],
+    "stickerUrl": null,
+    "input": "https://www.tiktok.com/@demokitchen/video/7713960753941712142",
+    "cid": "7655400000000000001",
+    "createTime": 1782460800,
+    "createTimeISO": "2026-06-26T08:00:00.000Z",
+    "diggCount": 3,
+    "replyCommentTotal": 0,
+    "uniqueId": "reply_demo",
+    "uid": "7100000000000000009",
+    "repliesToId": "7655354445920699138",
+    "likedByAuthor": false,
+    "pinnedByAuthor": false,
+    "videoWebUrl": "https://www.tiktok.com/@demokitchen/video/7713960753941712142",
+    "submittedVideoUrl": "https://www.tiktok.com/@demokitchen/video/7713960753941712142",
+    "images": [
+     "https://p16-sign.tiktokcdn-us.com/comment_image.jpeg"
+    ],
+    "sticker": null
+   }
+  ],
+  "ourRowsFromRival": [
+   {
+    "text": "Ranking the top creators of the year",
+    "commentId": "7399984975553086214",
+    "postedAtTimestamp": 1722943276,
+    "postedAt": "2024-08-06T11:21:16Z",
+    "likes": 246,
+    "replies": 3,
+    "commenterUsername": "demo_fan",
+    "commenterId": "6904063862041396225",
+    "commenterAvatar": "https://p77-sign-va.tiktokcdn.com/demo_fan.jpeg",
+    "replyToCommentId": null,
+    "isLikedByCreator": false,
+    "isPinned": false,
+    "videoUrl": "https://www.tiktok.com/@demo_creator/video/6862153058223197445",
+    "input": "https://www.tiktok.com/@demo_creator/video/6862153058223197445"
+   }
+  ],
+  "mergeOurRowsFromRival": [
+   {
+    "text": "Ranking the top creators of the year",
+    "diggCount": 246,
+    "replyCommentTotal": 3,
+    "createTimeISO": "2024-08-06T11:21:16.000Z",
+    "createTime": 1722943276,
+    "uniqueId": "demo_fan",
+    "videoWebUrl": "https://www.tiktok.com/@demo_creator/video/6862153058223197445",
+    "uid": "6904063862041396225",
+    "cid": "7399984975553086214",
+    "avatarThumbnail": "https://p77-sign-va.tiktokcdn.com/demo_fan.jpeg",
+    "likedByAuthor": false,
+    "pinnedByAuthor": false,
+    "repliesToId": null,
+    "submittedVideoUrl": "https://www.tiktok.com/@demo_creator/video/6862153058223197445",
+    "commentId": "7399984975553086214",
+    "postedAtTimestamp": 1722943276,
+    "postedAt": "2024-08-06T11:21:16Z",
+    "likes": 246,
+    "replies": 3,
+    "commenterUsername": "demo_fan",
+    "commenterId": "6904063862041396225",
+    "commenterAvatar": "https://p77-sign-va.tiktokcdn.com/demo_fan.jpeg",
+    "replyToCommentId": null,
+    "isLikedByCreator": false,
+    "isPinned": false,
+    "videoUrl": "https://www.tiktok.com/@demo_creator/video/6862153058223197445",
+    "input": "https://www.tiktok.com/@demo_creator/video/6862153058223197445"
+   }
+  ]
+ },
+ "curious-coder-linkedin-jobs-scraper": {
+  "deepmine/linkedin-jobs-search": {
+   "ourInput": {
+    "searchUrls": [
+     "https://www.linkedin.com/jobs/search/?keywords=data%20analyst&location=Germany"
+    ],
+    "jobUrls": [
+     "https://www.linkedin.com/jobs/view/4501951645"
+    ],
+    "companyUrls": [
+     "https://www.linkedin.com/company/demo-company/"
+    ],
+    "postedWithin": "pastWeek",
+    "companies": [
+     "1441"
+    ],
+    "includeCompanyDetails": true,
+    "maxResults": 200,
+    "includeHtml": true
+   },
+   "ourInputWarnings": [
+    {
+     "field": "count",
+     "reason": "0 means no limit there; it was left out so the default applies."
+    }
+   ],
+   "rivalInputBack": {
+    "urls": [
+     "https://www.linkedin.com/jobs/search/?keywords=data%20analyst&location=Germany",
+     "https://www.linkedin.com/jobs/view/4501951645",
+     "https://www.linkedin.com/company/demo-company/"
+    ],
+    "datePosted": "pastWeek",
+    "companyIds": [
+     "1441"
+    ],
+    "scrapeCompany": true,
+    "limitPerSource": 200
+   },
+   "rivalInputBackWarnings": []
+  },
+  "rivalRows": [
+   {
+    "title": "Data Analyst (m/w/d)",
+    "companyLogo": "https://media.licdn.com/dms/image/v2/demo/company-logo_100_100/0.png",
+    "location": "Munich, Bavaria, Germany",
+    "benefits": [
+     "Actively Hiring"
+    ],
+    "applyUrl": "https://careers.example.com/jobs/4501951645",
+    "jobPosterName": "Alex Example",
+    "jobPosterTitle": "Talent Partner",
+    "jobPosterPhoto": null,
+    "employmentType": "Full-time",
+    "industries": "Software Development",
+    "descriptionHtml": "<p>We are hiring a data analyst to join our team in Munich.</p>",
+    "id": "4501951645",
+    "link": "https://www.linkedin.com/jobs/view/4501951645",
+    "companyName": "Demo GmbH",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/demo-gmbh",
+    "salaryInfo": [
+     "€55,000.00/yr",
+     "€70,000.00/yr"
+    ],
+    "postedAt": "2026-12-14",
+    "applicantsCount": "69",
+    "descriptionText": "We are hiring a data analyst to join our team in Munich.",
+    "jobPosterProfileUrl": "https://de.linkedin.com/in/alex-example",
+    "seniorityLevel": "Entry level",
+    "companyDescription": "Demo GmbH builds analytics tools.",
+    "companyWebsite": "https://www.example.com",
+    "companySlogan": "Data for everyone",
+    "companyEmployeesCount": 412,
+    "companyAddress": {
+     "streetAddress": "Demostrasse 1",
+     "addressLocality": "Munich",
+     "addressRegion": "Bavaria",
+     "postalCode": "80331",
+     "addressCountry": "DE"
+    },
+    "postedAtRelative": "1 day ago",
+    "inputUrl": "https://www.linkedin.com/jobs/search?keywords=data+analyst&location=Germany"
+   },
+   {
+    "title": "Junior BI Developer",
+    "location": "Berlin, Germany",
+    "employmentType": "Full-time",
+    "id": "4502000001",
+    "link": "https://www.linkedin.com/jobs/view/4502000001",
+    "companyName": "Example AG",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/example-ag",
+    "salaryInfo": [],
+    "postedAt": "2026-12-15",
+    "applicantsCount": null,
+    "descriptionText": "Build dashboards.",
+    "seniorityLevel": "Associate",
+    "postedAtRelative": "5 hours ago"
+   }
+  ],
+  "mergeRows": [
+   {
+    "companyLogo": "https://media.licdn.com/dms/image/v2/demo/company-logo_100_100/0.png",
+    "title": "Data Analyst (m/w/d)",
+    "company": "Demo GmbH",
+    "location": "Munich, Bavaria, Germany",
+    "salary": "€55,000.00/yr - €70,000.00/yr",
+    "salaryMin": 55000,
+    "salaryMax": 70000,
+    "salaryPeriod": "yearly",
+    "salaryCurrency": "EUR",
+    "employmentType": "Full-time",
+    "seniority": "Entry level",
+    "workplaceType": "Hybrid",
+    "applicants": 69,
+    "applicantsText": "69 applicants",
+    "isEasyApply": false,
+    "applyUrl": "https://careers.example.com/jobs/4501951645",
+    "postedAt": "2026-12-14T00:00:00.000Z",
+    "postedTimeAgo": "1 day ago",
+    "jobState": "open",
+    "jobUrl": "https://www.linkedin.com/jobs/view/4501951645",
+    "companyUrl": "https://www.linkedin.com/company/demo-gmbh",
+    "jobPosterName": "Alex Example",
+    "jobPosterTitle": "Talent Partner",
+    "jobPosterUrl": "https://de.linkedin.com/in/alex-example",
+    "jobPosterPhoto": null,
+    "industries": "Software Development",
+    "benefits": [
+     "Actively Hiring"
+    ],
+    "description": "We are hiring a data analyst to join our team in Munich.",
+    "descriptionHtml": "<p>We are hiring a data analyst to join our team in Munich.</p>",
+    "locationCity": "Munich",
+    "locationState": "Bavaria",
+    "locationCountry": "Germany",
+    "jobId": "4501951645",
+    "companyId": "35541570",
+    "companyWebsite": "https://www.example.com",
+    "companyDescription": "Demo GmbH builds analytics tools.",
+    "companySlogan": "Data for everyone",
+    "companyEmployeesOnLinkedIn": 412,
+    "companyStreetAddress": "Demostrasse 1",
+    "companyCity": "Munich",
+    "companyRegion": "Bavaria",
+    "companyPostalCode": "80331",
+    "companyCountry": "DE",
+    "searchKeywords": "data analyst",
+    "searchLocation": "Germany",
+    "searchUrl": "https://www.linkedin.com/jobs/search?keywords=data+analyst&location=Germany",
+    "scrapedAt": "2026-12-15T21:44:15.809Z",
+    "id": "4501951645",
+    "link": "https://www.linkedin.com/jobs/view/4501951645",
+    "companyName": "Demo GmbH",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/demo-gmbh",
+    "salaryInfo": [
+     "€55,000.00/yr",
+     "€70,000.00/yr"
+    ],
+    "applicantsCount": "69",
+    "descriptionText": "We are hiring a data analyst to join our team in Munich.",
+    "jobPosterProfileUrl": "https://de.linkedin.com/in/alex-example",
+    "seniorityLevel": "Entry level",
+    "companyEmployeesCount": 412,
+    "companyAddress": {
+     "streetAddress": "Demostrasse 1",
+     "addressLocality": "Munich",
+     "addressRegion": "Bavaria",
+     "postalCode": "80331",
+     "addressCountry": "DE"
+    },
+    "postedAtRelative": "1 day ago",
+    "inputUrl": "https://www.linkedin.com/jobs/search?keywords=data+analyst&location=Germany"
+   },
+   {
+    "title": "Junior BI Developer",
+    "company": "Example AG",
+    "location": "Berlin, Germany",
+    "salary": null,
+    "employmentType": "Full-time",
+    "seniority": "Associate",
+    "applicants": null,
+    "applicantsText": null,
+    "isEasyApply": true,
+    "postedAt": "2026-12-15T00:00:00.000Z",
+    "postedTimeAgo": "5 hours ago",
+    "jobUrl": "https://www.linkedin.com/jobs/view/4502000001",
+    "companyUrl": "https://www.linkedin.com/company/example-ag",
+    "description": "Build dashboards.",
+    "jobId": "4502000001",
+    "id": "4502000001",
+    "link": "https://www.linkedin.com/jobs/view/4502000001",
+    "companyName": "Example AG",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/example-ag",
+    "salaryInfo": [],
+    "applicantsCount": null,
+    "descriptionText": "Build dashboards.",
+    "seniorityLevel": "Associate",
+    "postedAtRelative": "5 hours ago"
+   }
+  ],
+  "ourRowsFromRival": [
+   {
+    "title": "English Data Labeling Analyst",
+    "companyLogo": "https://media.licdn.com/dms/image/demo-social.png",
+    "location": "Los Angeles Metropolitan Area",
+    "benefits": [
+     "Actively Hiring"
+    ],
+    "applyUrl": "",
+    "jobPosterName": "Recruiter Example",
+    "jobPosterTitle": "Technical Recruiter",
+    "employmentType": "Contract",
+    "industries": "Retail Office Equipment",
+    "descriptionHtml": "<p>Remote locations: Los Angeles, CA</p>",
+    "jobId": "3692563200",
+    "jobUrl": "https://www.linkedin.com/jobs/view/3692563200",
+    "company": "Demo Social",
+    "companyUrl": "https://www.linkedin.com/company/demo-social",
+    "salary": "$17.00 - $19.00",
+    "postedAt": "2023-08-16T00:00:00.000Z",
+    "applicants": 200,
+    "description": "Remote locations: Los Angeles, CA",
+    "jobPosterUrl": "https://www.linkedin.com/in/recruiter-example",
+    "seniority": "Associate",
+    "companyDescription": "Demo Social builds social apps.",
+    "companyWebsite": "https://www.example.org",
+    "companyEmployeesOnLinkedIn": 36275
+   }
+  ],
+  "mergeOurRowsFromRival": [
+   {
+    "id": "3692563200",
+    "link": "https://www.linkedin.com/jobs/view/3692563200",
+    "title": "English Data Labeling Analyst",
+    "companyName": "Demo Social",
+    "companyLinkedinUrl": "https://www.linkedin.com/company/demo-social",
+    "companyLogo": "https://media.licdn.com/dms/image/demo-social.png",
+    "location": "Los Angeles Metropolitan Area",
+    "salaryInfo": [
+     "$17.00",
+     "$19.00"
+    ],
+    "postedAt": "2023-08-16",
+    "benefits": [
+     "Actively Hiring"
+    ],
+    "descriptionHtml": "<p>Remote locations: Los Angeles, CA</p>",
+    "applicantsCount": "200",
+    "applyUrl": "",
+    "descriptionText": "Remote locations: Los Angeles, CA",
+    "jobPosterName": "Recruiter Example",
+    "jobPosterTitle": "Technical Recruiter",
+    "jobPosterProfileUrl": "https://www.linkedin.com/in/recruiter-example",
+    "seniorityLevel": "Associate",
+    "employmentType": "Contract",
+    "jobFunction": "Other",
+    "industries": "Retail Office Equipment",
+    "companyDescription": "Demo Social builds social apps.",
+    "companyWebsite": "https://www.example.org",
+    "companyEmployeesCount": 36275,
+    "jobId": "3692563200",
+    "jobUrl": "https://www.linkedin.com/jobs/view/3692563200",
+    "company": "Demo Social",
+    "companyUrl": "https://www.linkedin.com/company/demo-social",
+    "salary": "$17.00 - $19.00",
+    "applicants": 200,
+    "description": "Remote locations: Los Angeles, CA",
+    "jobPosterUrl": "https://www.linkedin.com/in/recruiter-example",
+    "seniority": "Associate",
+    "companyEmployeesOnLinkedIn": 36275
+   }
+  ]
+ },
+ "valig-linkedin-jobs-scraper": {
+  "deepmine/linkedin-jobs-search": {
+   "ourInput": {
+    "postedWithin": "pastWeek",
+    "companies": [
+     "Goliath Demo",
+     "1035"
+    ],
+    "maxResults": 250,
+    "skipJobIds": [
+     "4219847745"
+    ],
+    "titleIncludes": [
+     "software engineer"
+    ],
+    "titleExcludes": [
+     "intern"
+    ],
+    "workplaceTypes": [
+     "Remote",
+     "Hybrid"
+    ],
+    "experienceLevels": [
+     "Mid-Senior level"
+    ],
+    "sortBy": "newest",
+    "keywords": "c++ developer",
+    "location": "New York, NY",
+    "easyApply": false,
+    "under10Applicants": false
+   },
+   "ourInputWarnings": [
+    {
+     "field": "urlParam",
+     "reason": "f_XYZ=1 has no equivalent and was not used."
+    }
+   ],
+   "rivalInputBack": {
+    "datePosted": "r604800",
+    "companyName": [
+     "Goliath Demo",
+     "1035"
+    ],
+    "limit": 250,
+    "skipJobId": [
+     "4219847745"
+    ],
+    "titleInclude": [
+     "software engineer"
+    ],
+    "titleExclude": [
+     "intern"
+    ],
+    "urlParam": [
+     "f_WT=2,3",
+     "f_E=4",
+     "sortBy=DD"
+    ],
+    "keywords": "c++ developer",
+    "location": "New York, NY",
+    "easyApply": false,
+    "under10Applicants": false
+   },
+   "rivalInputBackWarnings": []
+  },
+  "rivalRows": [
+   {
+    "title": "C++ Software Engineer",
+    "location": "New York, NY",
+    "companyUrl": "https://www.linkedin.com/company/goliath-demo",
+    "salary": "$250,000.00/yr - $400,000.00/yr",
+    "postedTimeAgo": "2 days ago",
+    "description": "Low-latency trading systems.",
+    "descriptionHtml": null,
+    "id": "4219800001",
+    "url": "https://www.linkedin.com/jobs/view/4219800001",
+    "companyName": "Goliath Demo",
+    "recruiterName": "Sam Recruiter",
+    "recruiterUrl": "https://www.linkedin.com/in/sam-recruiter",
+    "experienceLevel": "Mid-Senior level",
+    "contractType": "Full-time",
+    "sector": "Financial Services",
+    "applyType": "EASY_APPLY",
+    "postedDate": "2026-12-13",
+    "applicationsCount": "64 applicants"
+   }
+  ],
+  "mergeRows": [
+   {
+    "title": "C++ Software Engineer",
+    "company": "Goliath Demo",
+    "location": "New York, NY",
+    "salary": "$250,000.00/yr - $400,000.00/yr",
+    "employmentType": "Full-time",
+    "seniority": "Mid-Senior level",
+    "industries": "Financial Services",
+    "applicants": 64,
+    "applicantsText": "64 applicants",
+    "isEasyApply": true,
+    "postedAt": "2026-12-13T00:00:00.000Z",
+    "postedTimeAgo": "2 days ago",
+    "jobUrl": "https://www.linkedin.com/jobs/view/4219800001",
+    "companyUrl": "https://www.linkedin.com/company/goliath-demo",
+    "jobPosterName": "Sam Recruiter",
+    "jobPosterUrl": "https://www.linkedin.com/in/sam-recruiter",
+    "description": "Low-latency trading systems.",
+    "descriptionHtml": null,
+    "jobId": "4219800001",
+    "id": "4219800001",
+    "url": "https://www.linkedin.com/jobs/view/4219800001",
+    "companyName": "Goliath Demo",
+    "recruiterName": "Sam Recruiter",
+    "recruiterUrl": "https://www.linkedin.com/in/sam-recruiter",
+    "experienceLevel": "Mid-Senior level",
+    "contractType": "Full-time",
+    "sector": "Financial Services",
+    "applyType": "EASY_APPLY",
+    "postedDate": "2026-12-13",
+    "applicationsCount": "64 applicants"
+   }
+  ],
+  "ourRowsFromRival": [
+   {
+    "title": "C++ Software Engineer",
+    "location": "New York, NY",
+    "companyUrl": "https://www.linkedin.com/company/goliath-demo",
+    "salary": "$250,000.00/yr - $800,000.00/yr",
+    "postedTimeAgo": "1 day ago",
+    "description": "We are working with a trading firm.",
+    "descriptionHtml": "<p>We are working with a trading firm.</p>",
+    "jobId": "4219847745",
+    "jobUrl": "https://www.linkedin.com/jobs/view/4219847745",
+    "company": "Goliath Demo",
+    "jobPosterName": "Sam Recruiter",
+    "jobPosterUrl": "https://www.linkedin.com/in/sam-recruiter",
+    "seniority": "Mid-Senior level",
+    "employmentType": "Full-time",
+    "industries": "Financial Services",
+    "isEasyApply": true,
+    "postedAt": "2025-04-30T00:00:00.000Z",
+    "applicantsText": "64 applicants"
+   }
+  ],
+  "mergeOurRowsFromRival": [
+   {
+    "id": "4219847745",
+    "url": "https://www.linkedin.com/jobs/view/4219847745",
+    "title": "C++ Software Engineer",
+    "location": "New York, NY",
+    "companyName": "Goliath Demo",
+    "companyUrl": "https://www.linkedin.com/company/goliath-demo",
+    "recruiterName": "Sam Recruiter",
+    "recruiterUrl": "https://www.linkedin.com/in/sam-recruiter",
+    "experienceLevel": "Mid-Senior level",
+    "contractType": "Full-time",
+    "workType": "Engineering",
+    "sector": "Financial Services",
+    "salary": "$250,000.00/yr - $800,000.00/yr",
+    "applyType": "EASY_APPLY",
+    "postedTimeAgo": "1 day ago",
+    "postedDate": "2025-04-30",
+    "applicationsCount": "64 applicants",
+    "description": "We are working with a trading firm.",
+    "descriptionHtml": "<p>We are working with a trading firm.</p>",
+    "jobId": "4219847745",
+    "jobUrl": "https://www.linkedin.com/jobs/view/4219847745",
+    "company": "Goliath Demo",
+    "jobPosterName": "Sam Recruiter",
+    "jobPosterUrl": "https://www.linkedin.com/in/sam-recruiter",
+    "seniority": "Mid-Senior level",
+    "employmentType": "Full-time",
+    "industries": "Financial Services",
+    "isEasyApply": true,
+    "postedAt": "2025-04-30T00:00:00.000Z",
+    "applicantsText": "64 applicants"
+   }
+  ]
+ },
+ "trudax-reddit-scraper-lite": {
+  "deepmine/reddit-scraper": {
+   "ourInput": {
+    "includeComments": true,
+    "maxCommentsPerPost": 5,
+    "searchTime": "month",
+    "maxResults": 200,
+    "maxItemsPerSource": 50,
+    "searches": [
+     "standing desk"
+    ],
+    "time": "month",
+    "includeNSFW": false
+   },
+   "ourInputWarnings": [
+    {
+     "field": "proxy",
+     "reason": "Proxies are picked automatically: datacenter first, residential only when Reddit refuses a request."
+    },
+    {
+     "field": "includeMediaLinks",
+     "reason": "Media links, votes and comment counts are in every row already."
+    },
+    {
+     "field": "scrollTimeout",
+     "reason": "No browser is used, so there is nothing to scroll."
+    }
+   ],
+   "rivalInputBack": {
+    "skipComments": false,
+    "maxComments": 5,
+    "maxItems": 200,
+    "maxPostCount": 50,
+    "searches": [
+     "standing desk"
+    ],
+    "time": "month",
+    "includeNSFW": false
+   },
+   "rivalInputBackWarnings": []
+  },
+  "deepmine/reddit-api": {
+   "ourInput": {
+    "includeComments": true,
+    "maxCommentsPerPost": 5,
+    "searchTime": "month",
+    "maxResults": 200,
+    "maxItemsPerSource": 50,
+    "searches": [
+     "standing desk"
+    ],
+    "time": "month",
+    "includeNSFW": false
+   },
+   "ourInputWarnings": [
+    {
+     "field": "proxy",
+     "reason": "Proxies are picked automatically: datacenter first, residential only when Reddit refuses a request."
+    },
+    {
+     "field": "includeMediaLinks",
+     "reason": "Media links, votes and comment counts are in every row already."
+    },
+    {
+     "field": "scrollTimeout",
+     "reason": "No browser is used, so there is nothing to scroll."
+    }
+   ],
+   "rivalInputBack": {
+    "skipComments": false,
+    "maxComments": 5,
+    "maxItems": 200,
+    "maxPostCount": 50,
+    "searches": [
+     "standing desk"
+    ],
+    "time": "month",
+    "includeNSFW": false
+   },
+   "rivalInputBackWarnings": []
+  },
+  "rivalRows": [
+   {
+    "body": "Thinking about buying one for my home office.",
+    "category": null,
+    "communityName": "r/homeoffice",
+    "createdAt": "2026-11-08T09:18:40Z",
+    "dataType": "post",
+    "flair": "Question",
+    "id": "t3_1xqudci",
+    "imageUrls": null,
+    "isAd": false,
+    "isVideo": false,
+    "over18": false,
+    "parsedCommunityName": "homeoffice",
+    "parsedId": "1xqudci",
+    "scrapedAt": "2026-12-15T20:48:10Z",
+    "title": "Is a standing desk worth it?",
+    "upVotes": 1155,
+    "url": "https://www.reddit.com/r/homeoffice/comments/1xqudci/is_a_standing_desk_worth_it/",
+    "username": "demo_user_1",
+    "authorFlair": null,
+    "numberOfComments": 459,
+    "upVoteRatio": 0.95,
+    "userId": "t2_2lkum3vu6f",
+    "thumbnailUrl": null,
+    "html": "<div class=\"md\"><p>Thinking about buying one for my home office.</p></div>",
+    "link": "https://www.reddit.com/r/homeoffice/comments/1xqudci/is_a_standing_desk_worth_it/",
+    "videoUrls": null
+   },
+   {
+    "body": "Mine fixed my back pain.",
+    "communityName": "r/homeoffice",
+    "createdAt": "2026-11-08T10:02:00Z",
+    "dataType": "comment",
+    "id": "t1_k9z0001",
+    "numberOfReplies": 4,
+    "parentId": "t3_1xqudci",
+    "parsedCommunityName": "homeoffice",
+    "parsedId": "k9z0001",
+    "postId": "t3_1xqudci",
+    "scrapedAt": "2026-12-15T20:48:11Z",
+    "upVotes": 210,
+    "url": "https://www.reddit.com/r/homeoffice/comments/1xqudci/comment/k9z0001/",
+    "username": "demo_user_2",
+    "userId": "t2_aaaa0002"
+   }
+  ],
+  "mergeRows": [
+   {
+    "dataType": "post",
+    "id": "t3_1xqudci",
+    "parsedId": "1xqudci",
+    "url": "https://www.reddit.com/r/homeoffice/comments/1xqudci/is_a_standing_desk_worth_it/",
+    "title": "Is a standing desk worth it?",
+    "body": "Thinking about buying one for my home office.",
+    "communityName": "r/homeoffice",
+    "parsedCommunityName": "homeoffice",
+    "username": "demo_user_1",
+    "userId": "t2_2lkum3vu6f",
+    "upVotes": 1155,
+    "upVoteRatio": 0.95,
+    "upvoteRatio": 0.95,
+    "numberOfComments": 459,
+    "commentsCount": 459,
+    "createdAt": "2026-11-08T09:18:40Z",
+    "flair": "Question",
+    "authorFlair": null,
+    "category": null,
+    "html": "<div class=\"md\"><p>Thinking about buying one for my home office.</p></div>",
+    "link": "https://www.reddit.com/r/homeoffice/comments/1xqudci/is_a_standing_desk_worth_it/",
+    "imageUrls": null,
+    "videoUrls": null,
+    "thumbnailUrl": null,
+    "isVideo": false,
+    "isAd": false,
+    "over18": false,
+    "scrapedAt": "2026-12-15T20:48:10Z",
+    "ageHours": 899.49,
+    "sentiment": "neutral"
+   },
+   {
+    "dataType": "comment",
+    "id": "t1_k9z0001",
+    "parsedId": "k9z0001",
+    "url": "https://www.reddit.com/r/homeoffice/comments/1xqudci/comment/k9z0001/",
+    "postId": "t3_1xqudci",
+    "parentId": "t3_1xqudci",
+    "body": "Mine fixed my back pain.",
+    "communityName": "r/homeoffice",
+    "parsedCommunityName": "homeoffice",
+    "username": "demo_user_2",
+    "userId": "t2_aaaa0002",
+    "upVotes": 210,
+    "numberOfReplies": 4,
+    "createdAt": "2026-11-08T10:02:00Z",
+    "scrapedAt": "2026-12-15T20:48:11Z"
+   }
+  ],
+  "ourRowsFromRival": [
+   {
+    "body": "Share yours",
+    "communityName": "r/homeoffice",
+    "createdAt": "2023-06-09T05:23:15.000Z",
+    "dataType": "post",
+    "flair": null,
+    "id": "t3_144w7sn",
+    "imageUrls": [],
+    "isAd": false,
+    "isVideo": false,
+    "over18": false,
+    "parsedCommunityName": "homeoffice",
+    "parsedId": "144w7sn",
+    "scrapedAt": "2023-06-09T05:23:28.409Z",
+    "title": "Best desk setup?",
+    "upVotes": 33,
+    "url": "https://www.reddit.com/r/homeoffice/comments/144w7sn/best_desk_setup/",
+    "username": "demo_user_3",
+    "numberOfComments": 12,
+    "upVoteRatio": 0.91,
+    "userId": "t2_bbbb0003",
+    "thumbnailUrl": "self",
+    "html": null,
+    "videoUrls": []
+   }
+  ],
+  "mergeOurRowsFromRival": [
+   {
+    "id": "t3_144w7sn",
+    "parsedId": "144w7sn",
+    "url": "https://www.reddit.com/r/homeoffice/comments/144w7sn/best_desk_setup/",
+    "username": "demo_user_3",
+    "userId": "t2_bbbb0003",
+    "title": "Best desk setup?",
+    "communityName": "r/homeoffice",
+    "parsedCommunityName": "homeoffice",
+    "body": "Share yours",
+    "html": null,
+    "numberOfComments": 12,
+    "flair": null,
+    "upVotes": 33,
+    "upVoteRatio": 0.91,
+    "isVideo": false,
+    "isAd": false,
+    "over18": false,
+    "thumbnailUrl": "self",
+    "imageUrls": [],
+    "videoUrls": [],
+    "createdAt": "2023-06-09T05:23:15.000Z",
+    "scrapedAt": "2023-06-09T05:23:28.409Z",
+    "dataType": "post"
+   }
+  ],
+  "rivalRowsFromApi": [
+   {
+    "body": "Thinking about buying one for my home office.",
+    "communityName": "r/homeoffice",
+    "createdAt": "2026-11-08T09:18:40Z",
+    "dataType": "post",
+    "id": "t3_1xqudci",
+    "isAd": false,
+    "isVideo": true,
+    "over18": false,
+    "parsedCommunityName": "homeoffice",
+    "parsedId": "1xqudci",
+    "title": "Is a standing desk worth it?",
+    "upVotes": 1155,
+    "url": "https://www.reddit.com/r/homeoffice/comments/1xqudci/is_a_standing_desk_worth_it/",
+    "username": "demo_user_1",
+    "authorFlair": "Remote worker",
+    "numberOfComments": 459,
+    "upVoteRatio": 0.95,
+    "userId": "t2_2lkum3vu6f",
+    "thumbnailUrl": null,
+    "html": "<div class=\"md\"><p>Thinking about buying one.</p></div>",
+    "link": null,
+    "videoUrls": [
+     "https://v.redd.it/demo123/DASH_720.mp4"
+    ]
+   }
+  ]
+ },
+ "automation-lab-reddit-scraper": {
+  "deepmine/reddit-scraper": {
+   "ourInput": {
+    "startUrls": [
+     {
+      "url": "https://www.reddit.com/r/homeoffice/"
+     }
+    ],
+    "searches": [
+     "ergonomic chair",
+     "standing desk"
+    ],
+    "withinSubreddit": "r/homeoffice",
+    "time": "month",
+    "searchTime": "month",
+    "includeNSFW": false,
+    "commentSort": "confidence",
+    "outputFormat": "rag_markdown",
+    "sort": "top",
+    "includeComments": true,
+    "maxCommentsPerPost": 50,
+    "commentDepth": 3
+   },
+   "ourInputWarnings": [
+    {
+     "field": "maxPostsPerSource",
+     "reason": "0 means no limit there; it was left out so the default applies."
+    },
+    {
+     "field": "deduplicatePosts",
+     "reason": "Duplicate posts are always removed."
+    },
+    {
+     "field": "mcpExportMaxItems",
+     "reason": "Use an Apify integration or webhook to send results elsewhere."
+    }
+   ],
+   "rivalInputBack": {
+    "urls": [
+     "https://www.reddit.com/r/homeoffice/"
+    ],
+    "searchQueries": [
+     "ergonomic chair",
+     "standing desk"
+    ],
+    "searchSubreddit": "r/homeoffice",
+    "timeFilter": "month",
+    "includeNsfw": false,
+    "commentSort": "best",
+    "outputFormat": "rag-markdown",
+    "sort": "top",
+    "includeComments": true,
+    "maxCommentsPerPost": 50,
+    "commentDepth": 3
+   },
+   "rivalInputBackWarnings": []
+  },
+  "deepmine/reddit-api": {
+   "ourInput": {
+    "outputFormat": "rag_markdown",
+    "startUrls": [
+     {
+      "url": "https://www.reddit.com/r/homeoffice/"
+     }
+    ],
+    "searches": [
+     "ergonomic chair",
+     "standing desk"
+    ],
+    "withinSubreddit": "r/homeoffice",
+    "time": "month",
+    "searchTime": "month",
+    "includeNSFW": false,
+    "commentSort": "confidence",
+    "sort": "top",
+    "includeComments": true,
+    "maxCommentsPerPost": 50,
+    "commentDepth": 3
+   },
+   "ourInputWarnings": [
+    {
+     "field": "maxPostsPerSource",
+     "reason": "0 means no limit there; it was left out so the default applies."
+    },
+    {
+     "field": "deduplicatePosts",
+     "reason": "Duplicate posts are always removed."
+    },
+    {
+     "field": "mcpExportMaxItems",
+     "reason": "Use an Apify integration or webhook to send results elsewhere."
+    }
+   ],
+   "rivalInputBack": {
+    "urls": [
+     "https://www.reddit.com/r/homeoffice/"
+    ],
+    "searchQueries": [
+     "ergonomic chair",
+     "standing desk"
+    ],
+    "searchSubreddit": "r/homeoffice",
+    "timeFilter": "month",
+    "includeNsfw": false,
+    "commentSort": "best",
+    "outputFormat": "rag-markdown",
+    "sort": "top",
+    "includeComments": true,
+    "maxCommentsPerPost": 50,
+    "commentDepth": 3
+   },
+   "rivalInputBackWarnings": []
+  },
+  "rivalRows": [
+   {
+    "title": "Is a standing desk worth it?",
+    "body": "Thinking about buying one for my home office.",
+    "url": "https://www.reddit.com/r/homeoffice/comments/1xqudci/is_a_standing_desk_worth_it/",
+    "createdAt": "2026-11-08T09:18:40Z",
+    "permalink": "/r/homeoffice/comments/1xqudci/is_a_standing_desk_worth_it/",
+    "upvoteRatio": 0.95,
+    "author": "demo_user_1",
+    "subreddit": "homeoffice",
+    "score": 1155,
+    "numComments": 459,
+    "type": "post",
+    "isNSFW": false
+   },
+   {
+    "body": "Mine fixed my back pain.",
+    "url": "https://www.reddit.com/r/homeoffice/comments/1xqudci/comment/k9z0001/",
+    "createdAt": "2026-11-08T10:02:00Z",
+    "parentId": "t3_1xqudci",
+    "postId": "t3_1xqudci",
+    "postTitle": "Is a standing desk worth it?",
+    "depth": 0,
+    "isTargetComment": false,
+    "author": "demo_user_2",
+    "subreddit": "homeoffice",
+    "score": 210,
+    "type": "comment"
+   }
+  ],
+  "mergeRows": [
+   {
+    "dataType": "post",
+    "id": "t3_1xqudci",
+    "parsedId": "1xqudci",
+    "url": "https://www.reddit.com/r/homeoffice/comments/1xqudci/is_a_standing_desk_worth_it/",
+    "permalink": "/r/homeoffice/comments/1xqudci/is_a_standing_desk_worth_it/",
+    "title": "Is a standing desk worth it?",
+    "body": "Thinking about buying one for my home office.",
+    "parsedCommunityName": "homeoffice",
+    "username": "demo_user_1",
+    "upVotes": 1155,
+    "upvoteRatio": 0.95,
+    "commentsCount": 459,
+    "createdAt": "2026-11-08T09:18:40Z",
+    "over18": false,
+    "author": "demo_user_1",
+    "subreddit": "homeoffice",
+    "score": 1155,
+    "numComments": 459,
+    "type": "post",
+    "isNSFW": false
+   },
+   {
+    "dataType": "comment",
+    "id": "t1_k9z0001",
+    "url": "https://www.reddit.com/r/homeoffice/comments/1xqudci/comment/k9z0001/",
+    "postId": "t3_1xqudci",
+    "parentId": "t3_1xqudci",
+    "postTitle": "Is a standing desk worth it?",
+    "body": "Mine fixed my back pain.",
+    "parsedCommunityName": "homeoffice",
+    "username": "demo_user_2",
+    "upVotes": 210,
+    "depth": 0,
+    "isTargetComment": false,
+    "createdAt": "2026-11-08T10:02:00Z",
+    "author": "demo_user_2",
+    "subreddit": "homeoffice",
+    "score": 210,
+    "type": "comment"
+   }
+  ],
+  "ourRowsFromRival": [
+   {
+    "title": "Is a standing desk worth it?",
+    "body": "Thinking about buying one.",
+    "url": "https://www.reddit.com/r/homeoffice/comments/1xqudci/is_a_standing_desk_worth_it/",
+    "createdAt": "2026-11-08T09:18:40.000Z",
+    "permalink": "/r/homeoffice/comments/1xqudci/is_a_standing_desk_worth_it/",
+    "upvoteRatio": 0.95,
+    "author": "demo_user_1",
+    "subreddit": "homeoffice",
+    "score": 1155,
+    "numComments": 459,
+    "type": "post",
+    "isNSFW": false
+   }
+  ],
+  "mergeOurRowsFromRival": [
+   {
+    "type": "post",
+    "id": "1xqudci",
+    "title": "Is a standing desk worth it?",
+    "author": "demo_user_1",
+    "subreddit": "homeoffice",
+    "score": 1155,
+    "upvoteRatio": 0.95,
+    "numComments": 459,
+    "url": "https://www.reddit.com/r/homeoffice/comments/1xqudci/is_a_standing_desk_worth_it/",
+    "permalink": "/r/homeoffice/comments/1xqudci/is_a_standing_desk_worth_it/",
+    "body": "Thinking about buying one.",
+    "createdAt": "2026-11-08T09:18:40.000Z",
+    "isNSFW": false
+   }
+  ]
+ },
+ "junglee-amazon-crawler": {
+  "deepmine/amazon-scraper": {
+   "ourInput": {
+    "categoryOrProductUrls": [
+     {
+      "url": "https://www.amazon.com/dp/B09X7MPX8L"
+     }
+    ],
+    "maxItemsPerStartUrl": 100,
+    "maxOffers": 3,
+    "scrapeSellers": false,
+    "useCaptchaSolver": false,
+    "scrapeProductVariantPrices": false,
+    "scrapeProductDetails": true,
+    "countryCode": "US",
+    "language": "en",
+    "proxyCountry": "AUTO_SELECT_PROXY_COUNTRY"
+   },
+   "ourInputWarnings": [],
+   "rivalInputBack": {
+    "categoryOrProductUrls": [
+     {
+      "url": "https://www.amazon.com/dp/B09X7MPX8L"
+     }
+    ],
+    "maxItemsPerStartUrl": 100,
+    "maxOffers": 3,
+    "scrapeSellers": false,
+    "useCaptchaSolver": false,
+    "scrapeProductVariantPrices": false,
+    "scrapeProductDetails": true,
+    "countryCode": "US",
+    "language": "en",
+    "proxyCountry": "AUTO_SELECT_PROXY_COUNTRY"
+   },
+   "rivalInputBackWarnings": []
+  },
+  "rivalRows": [
+   {
+    "title": "Demo 1TB microSD Memory Card with Adapter",
+    "url": "https://www.amazon.com/dp/B09X7MPX8L",
+    "asin": "B09X7MPX8L",
+    "inStock": true,
+    "inStockText": "Only 8 left in stock - order soon.",
+    "brand": "DemoBrand",
+    "stars": 4.8,
+    "reviewsCount": 36704,
+    "answeredQuestions": 151,
+    "breadCrumbs": "Electronics › Computers & Accessories › Memory Cards",
+    "thumbnailImage": "https://m.media-amazon.com/images/I/716kSUlHouL._AC_SX300_.jpg",
+    "features": [
+     "Fast offload speeds"
+    ],
+    "variantAsins": [],
+    "variantAttributes": [],
+    "delivery": "Thursday, January 26",
+    "fastestDelivery": "Sunday, January 22",
+    "returnPolicy": "Eligible for Return, Refund or Replacement within 30 days of receipt",
+    "support": "Free tech support included",
+    "bestsellerRanks": null,
+    "locationText": "Deliver to New York 10001",
+    "price": {
+     "value": 145.5,
+     "currency": "$"
+    },
+    "listPrice": {
+     "value": 299.99,
+     "currency": "$"
+    },
+    "shippingPrice": {
+     "value": 0,
+     "currency": "$"
+    },
+    "starsBreakdown": {
+     "5star": 0.86,
+     "4star": 0.09,
+     "3star": 0.02,
+     "2star": 0.01,
+     "1star": 0.01
+    },
+    "seller": {
+     "name": "Direct Suppliers Demo",
+     "id": "A210SJF12S88M5",
+     "url": "https://www.amazon.com/gp/help/seller/at-a-glance.html?seller=A210SJF12S88M5"
+    },
+    "reviewsLink": "https://www.amazon.com/product-reviews/B09X7MPX8L",
+    "visitStoreLink": "https://www.amazon.com/stores/DemoBrand/page/1",
+    "priceVariants": null,
+    "offers": [
+     {
+      "position": 1,
+      "condition": "New",
+      "price": {
+       "value": 145.5,
+       "currency": "$"
+      },
+      "seller": {
+       "name": "Direct Suppliers Demo",
+       "id": "A210SJF12S88M5"
+      }
+     }
+    ],
+    "productComparison": [
+     {
+      "asin": "B08GY9NYRM"
+     },
+     {
+      "asin": "B07FCMKK5X"
+     }
+    ]
+   },
+   {
+    "title": "Demo Book Light",
+    "url": "https://www.amazon.co.uk/dp/B0BX76RXYV",
+    "asin": "B0BX76RXYV",
+    "stars": 4.1,
+    "reviewsCount": 41,
+    "price": null,
+    "listPrice": null,
+    "starsBreakdown": {
+     "5star": null,
+     "4star": null,
+     "3star": null,
+     "2star": null,
+     "1star": null
+    },
+    "seller": {
+     "name": "Vend Demo Ltd",
+     "id": null
+    },
+    "offers": null,
+    "productComparison": null
+   }
+  ],
+  "mergeRows": [
+   {
+    "thumbnailImage": "https://m.media-amazon.com/images/I/716kSUlHouL._AC_SX300_.jpg",
+    "title": "Demo 1TB microSD Memory Card with Adapter",
+    "brand": "DemoBrand",
+    "asin": "B09X7MPX8L",
+    "url": "https://www.amazon.com/dp/B09X7MPX8L",
+    "price": "$145.50",
+    "priceValue": 145.5,
+    "currency": "USD",
+    "listPrice": "$299.99",
+    "listPriceValue": 299.99,
+    "shippingPrice": "Free",
+    "shippingPriceValue": 0,
+    "isPrime": true,
+    "inStock": true,
+    "inStockText": "Only 8 left in stock - order soon.",
+    "stars": 4.8,
+    "reviewsCount": 36704,
+    "fiveStarPercent": 86,
+    "fourStarPercent": 9,
+    "threeStarPercent": 2,
+    "twoStarPercent": 1,
+    "oneStarPercent": 1,
+    "answeredQuestions": 151,
+    "breadCrumbs": "Electronics › Computers & Accessories › Memory Cards",
+    "features": [
+     "Fast offload speeds"
+    ],
+    "variantAsins": [],
+    "delivery": "Thursday, January 26",
+    "fastestDelivery": "Sunday, January 22",
+    "returnPolicy": "Eligible for Return, Refund or Replacement within 30 days of receipt",
+    "support": "Free tech support included",
+    "variantAttributes": [],
+    "variantPrices": null,
+    "sellerName": "Direct Suppliers Demo",
+    "sellerId": "A210SJF12S88M5",
+    "sellerUrl": "https://www.amazon.com/gp/help/seller/at-a-glance.html?seller=A210SJF12S88M5",
+    "soldBy": "Direct Suppliers Demo",
+    "shipsFrom": "Amazon",
+    "offersCount": 3,
+    "lowestOfferPrice": 139.99,
+    "offersJson": "[{\"position\":1,\"condition\":\"New\",\"price\":{\"value\":145.5,\"currency\":\"$\"},\"seller\":{\"name\":\"Direct Suppliers Demo\",\"id\":\"A210SJF12S88M5\"}}]",
+    "offers": [
+     "New $145.50 from Direct Suppliers Demo"
+    ],
+    "productComparisonAsins": [
+     "B08GY9NYRM",
+     "B07FCMKK5X"
+    ],
+    "reviewsUrl": "https://www.amazon.com/product-reviews/B09X7MPX8L",
+    "storeUrl": "https://www.amazon.com/stores/DemoBrand/page/1",
+    "bestsellerRanks": null,
+    "locationText": "Deliver to New York 10001",
+    "scrapedAt": "2026-12-15T12:00:00Z",
+    "starsBreakdown": {
+     "5star": 0.86,
+     "4star": 0.09,
+     "3star": 0.02,
+     "2star": 0.01,
+     "1star": 0.01
+    },
+    "seller": {
+     "name": "Direct Suppliers Demo",
+     "id": "A210SJF12S88M5",
+     "url": "https://www.amazon.com/gp/help/seller/at-a-glance.html?seller=A210SJF12S88M5"
+    },
+    "reviewsLink": "https://www.amazon.com/product-reviews/B09X7MPX8L",
+    "visitStoreLink": "https://www.amazon.com/stores/DemoBrand/page/1",
+    "priceVariants": null,
+    "productComparison": [
+     {
+      "asin": "B08GY9NYRM"
+     },
+     {
+      "asin": "B07FCMKK5X"
+     }
+    ]
+   },
+   {
+    "title": "Demo Book Light",
+    "asin": "B0BX76RXYV",
+    "url": "https://www.amazon.co.uk/dp/B0BX76RXYV",
+    "price": null,
+    "priceValue": null,
+    "currency": "GBP",
+    "listPrice": null,
+    "listPriceValue": null,
+    "stars": 4.1,
+    "reviewsCount": 41,
+    "fiveStarPercent": null,
+    "fourStarPercent": null,
+    "threeStarPercent": null,
+    "twoStarPercent": null,
+    "oneStarPercent": null,
+    "sellerName": null,
+    "soldBy": "Vend Demo Ltd",
+    "sellerId": null,
+    "offersJson": null,
+    "productComparisonAsins": null,
+    "starsBreakdown": {
+     "5star": null,
+     "4star": null,
+     "3star": null,
+     "2star": null,
+     "1star": null
+    },
+    "seller": {
+     "name": "Vend Demo Ltd",
+     "id": null
+    },
+    "offers": null,
+    "productComparison": null
+   }
+  ],
+  "ourRowsFromRival": [
+   {
+    "title": "Demo 1TB microSD Memory Card with Adapter",
+    "url": "https://www.amazon.com/dp/B09X7MPX8L",
+    "asin": "B09X7MPX8L",
+    "inStock": true,
+    "inStockText": "Only 8 left in stock - order soon.",
+    "brand": "DemoBrand",
+    "stars": 4.8,
+    "reviewsCount": 36704,
+    "answeredQuestions": 151,
+    "priceValue": 145.5,
+    "currency": "USD",
+    "price": "$145.50",
+    "listPriceValue": 299.99,
+    "listPrice": "$299.99",
+    "shippingPrice": null,
+    "fiveStarPercent": 86,
+    "fourStarPercent": 9,
+    "threeStarPercent": 2,
+    "twoStarPercent": 1,
+    "oneStarPercent": 1,
+    "sellerName": "Direct Suppliers Demo",
+    "sellerId": "A210SJF12S88M5",
+    "sellerUrl": "/gp/help/seller/at-a-glance.html?seller=A210SJF12S88M5",
+    "sellerRatingsCount": null,
+    "sellerStars": null,
+    "reviewsUrl": "https://www.amazon.com/product-reviews/B09X7MPX8L",
+    "variantPrices": null
+   }
+  ],
+  "mergeOurRowsFromRival": [
+   {
+    "title": "Demo 1TB microSD Memory Card with Adapter",
+    "url": "https://www.amazon.com/dp/B09X7MPX8L",
+    "asin": "B09X7MPX8L",
+    "inStock": true,
+    "inStockText": "Only 8 left in stock - order soon.",
+    "brand": "DemoBrand",
+    "price": {
+     "value": 145.5,
+     "currency": "$"
+    },
+    "listPrice": {
+     "value": 299.99,
+     "currency": "$"
+    },
+    "shippingPrice": null,
+    "stars": 4.8,
+    "starsBreakdown": {
+     "5star": 0.86,
+     "4star": 0.09,
+     "3star": 0.02,
+     "2star": 0.01,
+     "1star": 0.01
+    },
+    "reviewsCount": 36704,
+    "answeredQuestions": 151,
+    "reviewsLink": "https://www.amazon.com/product-reviews/B09X7MPX8L",
+    "seller": {
+     "name": "Direct Suppliers Demo",
+     "id": "A210SJF12S88M5",
+     "url": "/gp/help/seller/at-a-glance.html?seller=A210SJF12S88M5",
+     "reviewsCount": null,
+     "averageRating": null
+    },
+    "priceVariants": null,
+    "priceValue": 145.5,
+    "currency": "USD",
+    "listPriceValue": 299.99,
+    "fiveStarPercent": 86,
+    "fourStarPercent": 9,
+    "threeStarPercent": 2,
+    "twoStarPercent": 1,
+    "oneStarPercent": 1,
+    "sellerName": "Direct Suppliers Demo",
+    "sellerId": "A210SJF12S88M5",
+    "sellerUrl": "/gp/help/seller/at-a-glance.html?seller=A210SJF12S88M5",
+    "sellerRatingsCount": null,
+    "sellerStars": null,
+    "reviewsUrl": "https://www.amazon.com/product-reviews/B09X7MPX8L",
+    "variantPrices": null
+   }
+  ]
+ },
+ "streamers-youtube-scraper": {
+  "deepmine/youtube-scraper": {
+   "ourInput": {
+    "transcriptionAndSubtitle": "ALWAYS_SUBTITLES",
+    "aiVideoSummary": true,
+    "searchQueries": [
+     "espresso machine review"
+    ],
+    "maxResults": 20,
+    "maxResultsShorts": 0,
+    "maxResultStreams": 0,
+    "startUrls": [],
+    "subtitlesLanguage": "en",
+    "subtitlesFormat": "srt",
+    "sortingOrder": "relevance",
+    "dateFilter": "month",
+    "videoType": "video"
+   },
+   "ourInputWarnings": [
+    {
+     "field": "transcriptionAndSubtitle",
+     "reason": "Speech to text is not offered. YouTube's own subtitles are returned where the video has them."
+    },
+    {
+     "field": "aiVideoSummary",
+     "reason": "AI video summaries are not generated; the column stays empty."
+    }
+   ],
+   "rivalInputBack": {
+    "aiVideoSummary": true,
+    "transcriptionAndSubtitle": "ALWAYS_SUBTITLES",
+    "searchQueries": [
+     "espresso machine review"
+    ],
+    "maxResults": 20,
+    "maxResultsShorts": 0,
+    "maxResultStreams": 0,
+    "startUrls": [],
+    "subtitlesLanguage": "en",
+    "subtitlesFormat": "srt",
+    "sortingOrder": "relevance",
+    "dateFilter": "month",
+    "videoType": "video"
+   },
+   "rivalInputBackWarnings": []
+  },
+  "rivalRows": [
+   {
+    "channelId": "UCdemo0000000000000000",
+    "channelName": "Demo Coffee Lab",
+    "channelUrl": "https://www.youtube.com/@democoffeelab",
+    "channelUsername": "democoffeelab",
+    "commentsCount": 318,
+    "commentsTurnedOff": false,
+    "date": "2026-11-20T15:00:00.000Z",
+    "duration": "00:12:31",
+    "fromYTUrl": "https://www.youtube.com/results?search_query=espresso+machine+review",
+    "hashtags": [
+     "#espresso"
+    ],
+    "id": "dQw4w9WgXcQ",
+    "input": "espresso machine review",
+    "isMonetized": true,
+    "likes": 4200,
+    "location": null,
+    "numberOfSubscribers": 380000,
+    "order": 0,
+    "subtitles": null,
+    "text": "We tested 6 machines.",
+    "thumbnailUrl": "https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg",
+    "title": "Best Espresso Machine for Beginners",
+    "type": "video",
+    "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "viewCount": 152000
+   }
+  ],
+  "mergeRows": [
+   {
+    "title": "Best Espresso Machine for Beginners",
+    "type": "video",
+    "id": "dQw4w9WgXcQ",
+    "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg",
+    "viewCount": 152000,
+    "date": "2026-11-20T15:00:00.000Z",
+    "likes": 4200,
+    "location": null,
+    "channelName": "Demo Coffee Lab",
+    "channelUrl": "https://www.youtube.com/@democoffeelab",
+    "channelUsername": "democoffeelab",
+    "channelId": "UCdemo0000000000000000",
+    "numberOfSubscribers": 380000,
+    "duration": "00:12:31",
+    "durationSeconds": 751,
+    "commentsCount": 318,
+    "text": "We tested 6 machines.",
+    "subtitles": null,
+    "order": 0,
+    "commentsTurnedOff": false,
+    "fromYTUrl": "https://www.youtube.com/results?search_query=espresso+machine+review",
+    "isMonetized": true,
+    "hashtags": [
+     "#espresso"
+    ],
+    "input": "espresso machine review",
+    "searchQuery": "espresso machine review",
+    "aiVideoSummary": null,
+    "scrapedAt": "2026-12-15T09:00:00Z"
+   }
+  ],
+  "ourRowsFromRival": [
+   {
+    "channelName": "Demo Coffee Lab",
+    "commentsCount": 318,
+    "date": "2026-11-20T15:00:00.000Z",
+    "duration": "00:12:31",
+    "id": "dQw4w9WgXcQ",
+    "likes": 4200,
+    "text": "We tested 6 machines.",
+    "title": "Best Espresso Machine for Beginners",
+    "type": "video",
+    "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "viewCount": 152000
+   }
+  ],
+  "mergeOurRowsFromRival": [
+   {
+    "title": "Best Espresso Machine for Beginners",
+    "type": "video",
+    "id": "dQw4w9WgXcQ",
+    "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "viewCount": 152000,
+    "date": "2026-11-20T15:00:00.000Z",
+    "likes": 4200,
+    "channelName": "Demo Coffee Lab",
+    "duration": "00:12:31",
+    "commentsCount": 318,
+    "text": "We tested 6 machines."
+   }
+  ]
+ },
+ "apify-google-search-scraper": {
+  "deepmine/google-search-scraper": {
+   "ourInput": {
+    "queries": [
+     "crm software intitle:pricing after:2026-01-01",
+     "project management software intitle:pricing after:2026-01-01"
+    ],
+    "languageCode": "de",
+    "tbs": "qdr:m6",
+    "includeAiOverview": true,
+    "focusOnPaidAds": false,
+    "maxPagesPerQuery": 2,
+    "site": "",
+    "mobileResults": false,
+    "includeUnfilteredResults": false,
+    "maxConcurrency": 10
+   },
+   "ourInputWarnings": [
+    {
+     "field": "beforeDate",
+     "reason": "Only a fixed date such as 2026-01-31 can be used here; 3 months was not used."
+    },
+    {
+     "field": "saveHtmlToKeyValueStore",
+     "reason": "Raw page HTML is not stored."
+    },
+    {
+     "field": "chatGptSearch",
+     "reason": "ChatGPT answers are not collected."
+    }
+   ],
+   "rivalInputBack": {
+    "queries": "crm software intitle:pricing after:2026-01-01\nproject management software intitle:pricing after:2026-01-01",
+    "searchLanguage": "de",
+    "quickDateRange": "m6",
+    "focusOnPaidAds": false,
+    "includeAiOverview": true,
+    "maxPagesPerQuery": 2,
+    "site": "",
+    "mobileResults": false,
+    "includeUnfilteredResults": false,
+    "maxConcurrency": 10
+   },
+   "rivalInputBackWarnings": []
+  },
+  "rivalRows": [
+   {
+    "type": "organic",
+    "position": 1,
+    "title": "The 10 Best CRM Software of 2026",
+    "url": "https://www.example.com/best-crm",
+    "displayedUrl": "www.example.com › best-crm",
+    "description": "Compare the top CRM tools for small teams.",
+    "emphasizedKeywords": [
+     "CRM"
+    ],
+    "searchQuery": {
+     "term": "crm software",
+     "url": "https://www.google.com/search?q=crm+software&hl=en&gl=us",
+     "device": "DESKTOP",
+     "page": 1,
+     "type": "SEARCH",
+     "domain": "google.com",
+     "countryCode": "US",
+     "languageCode": "en",
+     "locationUule": null
+    },
+    "siteLinks": [],
+    "date": null
+   },
+   {
+    "type": "organic",
+    "position": 2,
+    "title": "CRM Software for Sales Teams",
+    "url": "https://crm.example.net/",
+    "displayedUrl": "crm.example.net",
+    "description": "Close more deals.",
+    "emphasizedKeywords": null,
+    "searchQuery": {
+     "term": "crm software",
+     "url": "https://www.google.com/search?q=crm+software&hl=en&gl=us",
+     "device": "DESKTOP",
+     "page": 1,
+     "type": "SEARCH",
+     "domain": "google.com",
+     "countryCode": "US",
+     "languageCode": "en",
+     "locationUule": null
+    },
+    "siteLinks": [
+     {
+      "title": "Pricing",
+      "url": "https://crm.example.net/pricing"
+     }
+    ]
+   },
+   {
+    "type": "paid",
+    "position": 1,
+    "title": "Try Demo CRM Free",
+    "url": "https://ads.example.com/crm",
+    "displayedUrl": "ads.example.com",
+    "description": "Start a free trial today.",
+    "searchQuery": {
+     "term": "crm software",
+     "url": "https://www.google.com/search?q=crm+software&hl=en&gl=us",
+     "device": "DESKTOP",
+     "page": 1,
+     "type": "SEARCH",
+     "domain": "google.com",
+     "countryCode": "US",
+     "languageCode": "en",
+     "locationUule": null
+    }
+   },
+   {
+    "type": "organic",
+    "position": 11,
+    "title": "CRM Buyer's Guide",
+    "url": "https://guide.example.org/crm",
+    "displayedUrl": "guide.example.org",
+    "description": "How to choose a CRM.",
+    "searchQuery": {
+     "term": "crm software",
+     "url": "https://www.google.com/search?q=crm+software&hl=en&gl=us&start=10",
+     "device": "DESKTOP",
+     "page": 2,
+     "type": "SEARCH",
+     "domain": "google.com",
+     "countryCode": "US",
+     "languageCode": "en",
+     "locationUule": null
+    }
+   }
+  ],
+  "mergeRows": [
+   {
+    "searchQuery": "crm software",
+    "countryCode": "us",
+    "languageCode": "en",
+    "page": 1,
+    "position": 1,
+    "positionOnPage": 1,
+    "type": "organic",
+    "isPaid": false,
+    "title": "The 10 Best CRM Software of 2026",
+    "url": "https://www.example.com/best-crm",
+    "domain": "www.example.com",
+    "displayedUrl": "www.example.com › best-crm",
+    "description": "Compare the top CRM tools for small teams.",
+    "emphasizedKeywords": [
+     "CRM"
+    ],
+    "date": null,
+    "sitelinks": [],
+    "searchUrl": "https://www.google.com/search?q=crm+software&hl=en&gl=us",
+    "relatedQueries": [],
+    "relatedSearches": [
+     "free crm software",
+     "crm for small business"
+    ],
+    "aiOverview": {
+     "text": "CRM software helps teams manage customers.",
+     "sources": [
+      {
+       "title": "What is CRM?",
+       "source": "Example",
+       "url": "https://www.example.org/crm"
+      }
+     ]
+    },
+    "peopleAlsoAsk": [
+     "What is the easiest CRM to use?"
+    ],
+    "peopleAlsoAskDetails": [
+     {
+      "question": "What is the easiest CRM to use?",
+      "snippet": null,
+      "url": null
+     }
+    ],
+    "scrapedAt": "2026-12-15T20:09:21.461Z",
+    "siteLinks": []
+   },
+   {
+    "searchQuery": "crm software",
+    "countryCode": "us",
+    "languageCode": "en",
+    "page": 1,
+    "position": 2,
+    "positionOnPage": 2,
+    "type": "organic",
+    "isPaid": false,
+    "title": "CRM Software for Sales Teams",
+    "url": "https://crm.example.net/",
+    "displayedUrl": "crm.example.net",
+    "description": "Close more deals.",
+    "emphasizedKeywords": null,
+    "sitelinks": [
+     {
+      "title": "Pricing",
+      "url": "https://crm.example.net/pricing"
+     }
+    ],
+    "searchUrl": "https://www.google.com/search?q=crm+software&hl=en&gl=us",
+    "siteLinks": [
+     {
+      "title": "Pricing",
+      "url": "https://crm.example.net/pricing"
+     }
+    ]
+   },
+   {
+    "searchQuery": "crm software",
+    "countryCode": "us",
+    "languageCode": "en",
+    "page": 1,
+    "position": 1,
+    "positionOnPage": 1,
+    "type": "paid",
+    "isPaid": true,
+    "title": "Try Demo CRM Free",
+    "url": "https://ads.example.com/crm",
+    "displayedUrl": "ads.example.com",
+    "description": "Start a free trial today.",
+    "searchUrl": "https://www.google.com/search?q=crm+software&hl=en&gl=us"
+   },
+   {
+    "searchQuery": "crm software",
+    "countryCode": "us",
+    "languageCode": "en",
+    "page": 2,
+    "position": 11,
+    "positionOnPage": 1,
+    "type": "organic",
+    "isPaid": false,
+    "title": "CRM Buyer's Guide",
+    "url": "https://guide.example.org/crm",
+    "displayedUrl": "guide.example.org",
+    "description": "How to choose a CRM.",
+    "searchUrl": "https://www.google.com/search?q=crm+software&hl=en&gl=us&start=10"
+   }
+  ],
+  "ourRowsFromRival": [
+   {
+    "type": "organic",
+    "position": 1,
+    "title": "Laptops & Notebook Computers",
+    "url": "https://www.example-store.com/laptops",
+    "displayedUrl": "https://www.example-store.com › Computers",
+    "description": "Shop for laptops.",
+    "emphasizedKeywords": "laptops | laptop",
+    "searchQuery": "laptop",
+    "page": 1,
+    "countryCode": "us",
+    "languageCode": "en",
+    "searchUrl": "http://www.google.com/search?q=laptop"
+   }
+  ],
+  "mergeOurRowsFromRival": [
+   {
+    "searchQuery": {
+     "term": "laptop",
+     "device": "DESKTOP",
+     "page": 1,
+     "type": "SEARCH",
+     "domain": "google.com",
+     "countryCode": "US",
+     "languageCode": "en",
+     "locationUule": null,
+     "url": "http://www.google.com/search?q=laptop"
+    },
+    "type": "organic",
+    "position": 1,
+    "title": "Laptops & Notebook Computers",
+    "url": "https://www.example-store.com/laptops",
+    "displayedUrl": "https://www.example-store.com › Computers",
+    "description": "Shop for laptops.",
+    "emphasizedKeywords": "laptops | laptop",
+    "productInfo": {},
+    "page": 1,
+    "countryCode": "us",
+    "languageCode": "en",
+    "searchUrl": "http://www.google.com/search?q=laptop"
+   }
+  ],
+  "pages": [
+   {
+    "searchQuery": {
+     "term": "crm software",
+     "url": "https://www.google.com/search?q=crm+software&hl=en&gl=us",
+     "device": "DESKTOP",
+     "page": 1,
+     "type": "SEARCH",
+     "domain": "google.com",
+     "countryCode": "US",
+     "languageCode": "en",
+     "locationUule": null
+    },
+    "resultsTotal": null,
+    "relatedQueries": [
+     {
+      "title": "free crm software",
+      "url": null
+     },
+     {
+      "title": "crm for small business",
+      "url": null
+     }
+    ],
+    "paidResults": [
+     {
+      "type": "paid",
+      "position": 1,
+      "title": "Try Demo CRM Free",
+      "url": "https://ads.example.com/crm",
+      "displayedUrl": "ads.example.com",
+      "description": "Start a free trial today.",
+      "productInfo": {}
+     }
+    ],
+    "paidProducts": [],
+    "organicResults": [
+     {
+      "type": "organic",
+      "position": 1,
+      "title": "The 10 Best CRM Software of 2026",
+      "url": "https://www.example.com/best-crm",
+      "displayedUrl": "www.example.com › best-crm",
+      "description": "Compare the top CRM tools for small teams.",
+      "emphasizedKeywords": [
+       "CRM"
+      ],
+      "siteLinks": [],
+      "date": null,
+      "productInfo": {}
+     },
+     {
+      "type": "organic",
+      "position": 2,
+      "title": "CRM Software for Sales Teams",
+      "url": "https://crm.example.net/",
+      "displayedUrl": "crm.example.net",
+      "description": "Close more deals.",
+      "emphasizedKeywords": null,
+      "siteLinks": [
+       {
+        "title": "Pricing",
+        "url": "https://crm.example.net/pricing"
+       }
+      ],
+      "productInfo": {}
+     }
+    ],
+    "peopleAlsoAsk": [
+     {
+      "question": "What is the easiest CRM to use?",
+      "answer": null,
+      "url": null,
+      "title": null,
+      "date": null
+     }
+    ],
+    "aiOverview": {
+     "text": "CRM software helps teams manage customers.",
+     "sources": [
+      {
+       "title": "What is CRM?",
+       "source": "Example",
+       "url": "https://www.example.org/crm"
+      }
+     ]
+    }
+   },
+   {
+    "searchQuery": {
+     "term": "crm software",
+     "url": "https://www.google.com/search?q=crm+software&hl=en&gl=us&start=10",
+     "device": "DESKTOP",
+     "page": 2,
+     "type": "SEARCH",
+     "domain": "google.com",
+     "countryCode": "US",
+     "languageCode": "en",
+     "locationUule": null
+    },
+    "resultsTotal": null,
+    "relatedQueries": [],
+    "paidResults": [],
+    "paidProducts": [],
+    "organicResults": [
+     {
+      "type": "organic",
+      "position": 11,
+      "title": "CRM Buyer's Guide",
+      "url": "https://guide.example.org/crm",
+      "displayedUrl": "guide.example.org",
+      "description": "How to choose a CRM.",
+      "productInfo": {}
+     }
+    ],
+    "peopleAlsoAsk": [],
+    "aiOverview": null
+   }
+  ],
+  "flatFromPages": [
+   {
+    "searchQuery": "Hotels in Seattle",
+    "countryCode": "us",
+    "languageCode": null,
+    "page": 1,
+    "searchUrl": "http://www.google.com/search?q=Hotels+in+Seattle&num=5",
+    "position": 1,
+    "type": "organic",
+    "isPaid": false,
+    "title": "Downtown Seattle Hotel",
+    "url": "https://www.example-hotel.com/",
+    "displayedUrl": "https://www.example-hotel.com",
+    "description": "A waterfront hotel.",
+    "emphasizedKeywords": [
+     "Seattle Hotel"
+    ],
+    "sitelinks": [],
+    "date": null
+   },
+   {
+    "searchQuery": "Hotels in Seattle",
+    "countryCode": "us",
+    "languageCode": null,
+    "page": 1,
+    "searchUrl": "http://www.google.com/search?q=Hotels+in+Seattle&num=5",
+    "position": 2,
+    "type": "organic",
+    "isPaid": false,
+    "title": "Seattle Hotels Guide",
+    "url": "https://www.example-guide.com/seattle",
+    "displayedUrl": "https://www.example-guide.com",
+    "description": "Where to stay.",
+    "emphasizedKeywords": [],
+    "sitelinks": [],
+    "date": null
+   }
+  ]
+ }
+}

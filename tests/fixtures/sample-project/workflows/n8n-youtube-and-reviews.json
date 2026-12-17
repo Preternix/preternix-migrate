@@ -1,0 +1,37 @@
+{
+  "name": "YouTube research and Maps reviews",
+  "nodes": [
+    {
+      "parameters": {
+        "actorId": {
+          "__rl": true,
+          "value": "h7sDV53CddomktSi5",
+          "mode": "list",
+          "cachedResultName": "YouTube Scraper (streamers/youtube-scraper)",
+          "cachedResultUrl": "https://console.apify.com/actors/h7sDV53CddomktSi5/input"
+        },
+        "customBody": "{\n  \"searchQueries\": [\"sourdough recipe\"],\n  \"maxResults\": 20,\n  \"oldestPostDate\": \"30 days\"\n}"
+      },
+      "name": "Run an Actor",
+      "type": "@apify/n8n-nodes-apify.apify",
+      "typeVersion": 1,
+      "position": [0, 0]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/compass~Google-Maps-Reviews-Scraper/run-sync-get-dataset-items",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"placeIds\": [\"ChIJN1t_tDeuEmsRUsoyG83frY4\"],\n  \"maxReviews\": 100,\n  \"reviewsSort\": \"newest\"\n}"
+      },
+      "name": "Reviews",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [220, 0]
+    }
+  ],
+  "connections": {
+    "Run an Actor": { "main": [[{ "node": "Reviews", "type": "main", "index": 0 }]] }
+  }
+}
