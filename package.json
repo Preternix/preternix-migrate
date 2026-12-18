@@ -54,11 +54,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/DeepMine-Research/preternix-migrate.git"
+    "url": "git+https://github.com/Preternix/preternix-migrate.git"
   },
-  "homepage": "https://github.com/DeepMine-Research/preternix-migrate#readme",
+  "homepage": "https://github.com/Preternix/preternix-migrate#readme",
   "bugs": {
-    "url": "https://github.com/DeepMine-Research/preternix-migrate/issues"
+    "url": "https://github.com/Preternix/preternix-migrate/issues"
   },
   "engines": {
     "node": ">=18.17.0"
