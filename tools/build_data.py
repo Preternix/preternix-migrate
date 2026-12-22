@@ -369,9 +369,9 @@ def build():
             if t not in schemas and t in A:
                 schemas[t] = schema_for(t)
         pairs[pid] = p
-    pairs_doc = {"version": "2.0.0", "checked": SNAP["fetchedAt"][:10], "pairs": pairs,
+    pairs_doc = {"version": "2.0.0", "checked": SNAP.get("schemasFetchedAt", SNAP["fetchedAt"])[:10], "pairs": pairs,
                  "schemas": {k: schemas[k] for k in sorted(schemas)},
-                 "schemasChecked": "Live default builds read on " + SNAP["fetchedAt"][:10]}
+                 "schemasChecked": "Live default builds read on " + SNAP.get("schemasFetchedAt", SNAP["fetchedAt"])[:10]}
 
     entries = []
     for row in RIVALS:

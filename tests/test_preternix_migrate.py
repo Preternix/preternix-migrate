@@ -165,8 +165,8 @@ class EstimateTest(SampleTest):
         return pm.estimate(**opts)["items"][0]
 
     def test_tiktok_all_plans(self):
-        expected = {"free": (370 + 130 + 0.03, 25), "starter": (300 + 100 + 0.03, 25),
-                    "scale": (230 + 80 + 0.03, 22), "business": (170 + 60 + 0.03, 19)}
+        expected = {"free": (370 + 130 + 0.03, 17), "starter": (300 + 100 + 0.03, 17),
+                    "scale": (230 + 80 + 0.03, 16), "business": (170 + 60 + 0.03, 15)}
         for plan, (rival, ours) in expected.items():
             i = self.one("clockworks/tiktok-scraper", plan)
             self.assertEqual(i["rivalCents"], cents(rival), plan)

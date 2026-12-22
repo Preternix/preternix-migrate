@@ -185,10 +185,10 @@ function one(actor, plan, opts = {}) {
 test('bill math: Clockworks TikTok with date filter on all four plans', () => {
   // result + date filter per video, $0.001 start x 30 runs; Preternix one price per video.
   const expected = {
-    free: [370 + 130 + 0.03, 25],
-    starter: [300 + 100 + 0.03, 25],
-    scale: [230 + 80 + 0.03, 22],
-    business: [170 + 60 + 0.03, 19],
+    free: [370 + 130 + 0.03, 17],
+    starter: [300 + 100 + 0.03, 17],
+    scale: [230 + 80 + 0.03, 16],
+    business: [170 + 60 + 0.03, 15],
   };
   for (const [plan, [rival, ours]] of Object.entries(expected)) {
     const i = one('clockworks/tiktok-scraper', plan);
@@ -263,7 +263,7 @@ test('estimate CLI prints the invoice and the enterprise contact', () => {
   const j = JSON.parse(run(['estimate', '--json', '--actor', 'apify/instagram-scraper', '--plan', 'scale']).stdout);
   assert.equal(j.actors[0].preternix.actorId, 'wUmOKV5HV0IaQ4r4d');
   assert.equal(j.actors[0].currentBill.monthlyUsd, '190.00');
-  assert.equal(j.actors[0].preternixBill.monthlyUsd, '10.00');
+  assert.equal(j.actors[0].preternixBill.monthlyUsd, '8.00');
 });
 
 // ------------------------------------------------------------------------------------------------- migrate

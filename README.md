@@ -49,7 +49,7 @@ Prices each Actor you use now against its Preternix drop-in, line by line:
 $ preternix-migrate estimate --actor compass/crawler-google-places --actor clockworks/tiktok-scraper --actor curious_coder/linkedin-jobs-scraper --monthly-rows 100000 --plan business
 Preternix switch estimate
 Plan: Business | 100,000 rows per Actor per month | 30 runs per month | add-ons: like-for-like
-Prices: live Apify Store list prices read 2026-12-17 03:06 UTC
+Prices: live Apify Store list prices read 2026-12-22 01:58 UTC
 
 1. compass/crawler-google-places -> deepmine/google-maps-scraper (Actor ID tCSAxbHnQ5BBxJOFK)
    Scraped place                                100,000 places at $1.50 per 1,000                 $150.00
@@ -68,9 +68,9 @@ Prices: live Apify Store list prices read 2026-12-17 03:06 UTC
    Add-on: Date filter                          100,000 videos at $0.60 per 1,000                  $60.00
    Actor start                                  30 runs at $0.001 each                              $0.03
    Current monthly bill                                                                           $230.03
-   Preternix: Video                             100,000 videos at $0.19 per 1,000                  $19.00
-   You save $211.03 a month and $2,532.36 a year (91.7% less, 12.1x lower).
-   Base price only, no add-ons: you save $151.03 a month.
+   Preternix: Video                             100,000 videos at $0.15 per 1,000                  $15.00
+   You save $215.03 a month and $2,580.36 a year (93.5% less, 15.3x lower).
+   Base price only, no add-ons: you save $155.03 a month.
    Not counted (billed per use): video-download, scrape-as-in-country, comment-dataset-item, follower-dataset-item, transcription-minute, ai-video-description, ai-video-summary. See --json for each one.
 
 3. curious_coder/linkedin-jobs-scraper -> deepmine/linkedin-jobs-search (Actor ID 0IXbIKrdAJaQ1rQVM)
@@ -80,9 +80,9 @@ Prices: live Apify Store list prices read 2026-12-17 03:06 UTC
    Preternix: Job                               100,000 jobs at $0.049 per 1,000                    $4.90
    You save $95.10 a month and $1,141.20 a year (95.1% less, 20.4x lower).
 
-Total for 3 Actors: current $742.54 a month, Preternix $28.90 a month.
-You save $713.64 a month and $8,563.68 a year.
-Base prices only, no add-ons: you save $391.14 a month.
+Total for 3 Actors: current $742.54 a month, Preternix $24.90 a month.
+You save $717.64 a month and $8,611.68 a year.
+Base prices only, no add-ons: you save $395.14 a month.
 High volume or custom terms: enterprise@preternix.com
 ```
 <!-- END EXAMPLE_ESTIMATE -->
@@ -189,7 +189,7 @@ print(rows[0]["likesCount"])
 
 ## Supported Actors and snapshot prices
 
-Base price per 1,000 results on the Apify Free and Business plans, read from the public Apify Store on December 15, 2026. Preternix Actors have no start fee and no add-on fees on these rows; see `estimate` for add-ons, start fees and the Starter and Scale plans.
+Base price per 1,000 results on the Apify Free and Business plans, read from the public Apify Store on December 21, 2026. Preternix Actors have no start fee and no add-on fees on these rows; see `estimate` for add-ons, start fees and the Starter and Scale plans.
 
 <!-- BEGIN SUPPORTED -->
 | Platform | Actor you use now | Preternix drop-in | Preternix Actor ID | Now, Free / Business | Preternix, Free / Business |
@@ -197,11 +197,11 @@ Base price per 1,000 results on the Apify Free and Business plans, read from the
 | Google Maps | `compass/crawler-google-places` | [`deepmine/google-maps-scraper`](https://apify.com/deepmine/google-maps-scraper) | `tCSAxbHnQ5BBxJOFK` | $4.00 / $1.50 | **$0.07 / $0.05** |
 | Google Maps | `lukaskrivka/google-maps-with-contact-details` | [`deepmine/google-maps-scraper`](https://apify.com/deepmine/google-maps-scraper) | `tCSAxbHnQ5BBxJOFK` | $5.00 / $2.10 | **$0.07 / $0.05** |
 | Google Maps | `compass/google-maps-reviews-scraper` | [`deepmine/google-maps-reviews-scraper`](https://apify.com/deepmine/google-maps-reviews-scraper) | `ncYI1IULrE3QcWDZj` | $0.60 / $0.30 | **$0.035 / $0.025** |
-| Instagram | `apify/instagram-scraper` | [`deepmine/instagram-scraper`](https://apify.com/deepmine/instagram-scraper) | `wUmOKV5HV0IaQ4r4d` | $2.70 / $1.50 | **$0.12 / $0.09** |
+| Instagram | `apify/instagram-scraper` | [`deepmine/instagram-scraper`](https://apify.com/deepmine/instagram-scraper) | `wUmOKV5HV0IaQ4r4d` | $2.70 / $1.50 | **$0.08 / $0.08** |
 | Instagram | `apify/instagram-reel-scraper` | [`deepmine/instagram-reels-search`](https://apify.com/deepmine/instagram-reels-search) | `snzcjRT2aFXVctn7N` | $2.60 / $1.00 | **$0.65 / $0.49** |
-| Instagram | `apify/instagram-profile-scraper` | [`deepmine/instagram-profile-scraper`](https://apify.com/deepmine/instagram-profile-scraper) | `1KZWzXLQKCUEM7zyC` | $2.60 / $1.60 | **$0.59 / $0.45** |
-| TikTok | `clockworks/tiktok-scraper` | [`deepmine/tiktok-scraper`](https://apify.com/deepmine/tiktok-scraper) | `vWLDh80tLmggRWba3` | $3.70 / $1.70 | **$0.25 / $0.19** |
-| TikTok | `xmolodtsov/tiktok-search-scraper` | [`deepmine/tiktok-search-api`](https://apify.com/deepmine/tiktok-search-api) | `1SpIR6vF0cL8oUfaU` | $0.30 / $0.20 | **$0.24 / $0.17** |
+| Instagram | `apify/instagram-profile-scraper` | [`deepmine/instagram-profile-scraper`](https://apify.com/deepmine/instagram-profile-scraper) | `1KZWzXLQKCUEM7zyC` | $2.60 / $1.60 | **$0.49 / $0.45** |
+| TikTok | `clockworks/tiktok-scraper` | [`deepmine/tiktok-scraper`](https://apify.com/deepmine/tiktok-scraper) | `vWLDh80tLmggRWba3` | $3.70 / $1.70 | **$0.17 / $0.15** |
+| TikTok | `xmolodtsov/tiktok-search-scraper` | [`deepmine/tiktok-search-api`](https://apify.com/deepmine/tiktok-search-api) | `1SpIR6vF0cL8oUfaU` | $0.30 / $0.20 | **$0.15 / $0.12** |
 | TikTok | `clockworks/tiktok-comments-scraper` | [`deepmine/tiktok-comments-scraper`](https://apify.com/deepmine/tiktok-comments-scraper) | `ta2wlC3ylMM9Gio8v` | $1.25 / $0.50 | **$0.15 / $0.10** |
 | YouTube | `streamers/youtube-scraper` | [`deepmine/youtube-scraper`](https://apify.com/deepmine/youtube-scraper) | `5VwXmeTWZgeo0fxXf` | $4.00 / $2.40 | **$0.25 / $0.19** |
 | YouTube | `pintostudio/youtube-transcript-scraper` | [`deepmine/youtube-transcript-scraper`](https://apify.com/deepmine/youtube-transcript-scraper) | `OWaOXhgz5ctv4lyHA` | $10.00 / $10.00 | **$0.39 / $0.29** |
@@ -220,8 +220,8 @@ Google Search Results Scraper bills per results page ($4.50 Free and $1.80 Busin
 
 ## Where the numbers come from
 
-- **Prices and Actor IDs:** the public Apify Store API, read on December 15, 2026 at 22:39 UTC (`data/live-snapshot.json`). These are list prices per event on each plan. Prices can change, so check each Actor's Store page before you switch.
-- **Input options and output columns:** each Actor's live input schema and dataset schema from the same read. Where an Actor publishes no dataset schema, `compat/pairs.json` says which source was used.
+- **Prices and Actor IDs:** the public Apify Store API, read on December 21, 2026 (`data/live-snapshot.json`). These are list prices per event on each plan. Prices can change, so check each Actor's Store page before you switch.
+- **Input options and output columns:** each Actor's live input schema and dataset schema, read on December 17, 2026. Where an Actor publishes no dataset schema, `compat/pairs.json` says which source was used.
 - **Platform usage:** Reddit Scraper Lite also bills Apify platform usage to you on top of its result price. `estimate` notes this; that usage is not included in its numbers.
 - **Free plan:** Apify includes $5 of usage credit a month. Each Actor's Store page lists its own Free plan limits.
 - **Refreshing the data:** `python3 tools/snapshot.py --fetch <dir>` (read-only requests) and `python3 tools/snapshot.py --from-raw <dir>`, then `python3 tools/build_data.py`, `python3 tools/embed_pairs.py` and `python3 tools/readme_tables.py`.

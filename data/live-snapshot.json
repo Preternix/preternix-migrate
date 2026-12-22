@@ -1,5 +1,6 @@
 {
- "fetchedAt": "2026-12-17T03:06:09Z",
+ "fetchedAt": "2026-12-22T01:58:13Z",
+ "schemasFetchedAt": "2026-12-17T03:06:09Z",
  "source": "https://api.apify.com/v2/acts/{id} and /builds/default (public, read-only GET)",
  "tiers": {
   "FREE": "Free",
@@ -1267,7 +1268,7 @@
    "isDeprecated": false,
    "defaultMemoryMbytes": 1024,
    "pricing": {
-    "effectiveAt": "2026-02-17T17:10:00.438Z",
+    "effectiveAt": "2026-12-18T06:07:48.401Z",
     "platformUsagePaidByUser": false,
     "events": {
      "profile": {
@@ -4502,17 +4503,17 @@
    "isDeprecated": false,
    "defaultMemoryMbytes": 512,
    "pricing": {
-    "effectiveAt": "2026-12-17T01:11:02.000Z",
+    "effectiveAt": "2026-12-19T02:05:16.000Z",
     "platformUsagePaidByUser": false,
     "events": {
      "apify-default-dataset-item": {
       "title": "Result",
       "primary": true,
       "usd": {
-       "FREE": "0.00012",
-       "BRONZE": "0.00012",
-       "SILVER": "0.0001",
-       "GOLD": "0.00009"
+       "FREE": "0.00008",
+       "BRONZE": "0.00008",
+       "SILVER": "0.00008",
+       "GOLD": "0.00008"
       },
       "tiered": true
      }
@@ -5127,16 +5128,16 @@
    "isDeprecated": false,
    "defaultMemoryMbytes": 512,
    "pricing": {
-    "effectiveAt": "2026-12-13T17:39:00.000Z",
+    "effectiveAt": "2026-12-20T04:16:08.000Z",
     "platformUsagePaidByUser": false,
     "events": {
      "apify-default-dataset-item": {
       "title": "Profile",
       "primary": true,
       "usd": {
-       "FREE": "0.00059",
-       "BRONZE": "0.00059",
-       "SILVER": "0.00052",
+       "FREE": "0.00049",
+       "BRONZE": "0.00049",
+       "SILVER": "0.00047",
        "GOLD": "0.00045"
       },
       "tiered": true
@@ -5362,17 +5363,17 @@
    "isDeprecated": false,
    "defaultMemoryMbytes": 512,
    "pricing": {
-    "effectiveAt": "2026-12-13T17:38:52.000Z",
+    "effectiveAt": "2026-12-19T17:42:23.000Z",
     "platformUsagePaidByUser": false,
     "events": {
      "apify-default-dataset-item": {
       "title": "Video",
       "primary": true,
       "usd": {
-       "FREE": "0.00025",
-       "BRONZE": "0.00025",
-       "SILVER": "0.00022",
-       "GOLD": "0.00019"
+       "FREE": "0.00017",
+       "BRONZE": "0.00017",
+       "SILVER": "0.00016",
+       "GOLD": "0.00015"
       },
       "tiered": true
      }
@@ -5663,17 +5664,17 @@
    "isDeprecated": false,
    "defaultMemoryMbytes": 512,
    "pricing": {
-    "effectiveAt": "2026-12-13T17:38:51.000Z",
+    "effectiveAt": "2026-12-21T20:24:33.000Z",
     "platformUsagePaidByUser": false,
     "events": {
      "apify-default-dataset-item": {
       "title": "result",
       "primary": true,
       "usd": {
-       "FREE": "0.00024",
-       "BRONZE": "0.00024",
-       "SILVER": "0.00021",
-       "GOLD": "0.00017"
+       "FREE": "0.00015",
+       "BRONZE": "0.00015",
+       "SILVER": "0.00014",
+       "GOLD": "0.00012"
       },
       "tiered": true
      }
@@ -7516,7 +7517,7 @@
    "isDeprecated": false,
    "defaultMemoryMbytes": 512,
    "pricing": {
-    "effectiveAt": "2026-12-17T02:01:54.000Z",
+    "effectiveAt": "2026-12-19T01:23:12.000Z",
     "platformUsagePaidByUser": false,
     "events": {
      "apify-default-dataset-item": {
@@ -7534,10 +7535,10 @@
       "title": "Comment",
       "primary": false,
       "usd": {
-       "FREE": "0.00024",
-       "BRONZE": "0.00024",
-       "SILVER": "0.00024",
-       "GOLD": "0.00024"
+       "FREE": "0.00015",
+       "BRONZE": "0.00015",
+       "SILVER": "0.00013",
+       "GOLD": "0.00012"
       },
       "tiered": false
      }
