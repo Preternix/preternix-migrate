@@ -24,7 +24,8 @@
     "data/",
     "preternix_migrate.py",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "!**/__pycache__"
   ],
   "scripts": {
     "build": "node --check bin/preternix-migrate.mjs && node --input-type=module -e \"import 'preternix-migrate'; import 'preternix-migrate/compat';\"",
