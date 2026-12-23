@@ -366,7 +366,7 @@ def build():
         p["rivalId"] = A[row["rival"]]["id"]
         p["oursId"] = A[row["target"]]["id"]
         for t in p.get("targets") or [p["ours"]]:
-            if t not in schemas and t in A:
+            if t in A:  # the live form, so new options and allowed values are known here too
                 schemas[t] = schema_for(t)
         pairs[pid] = p
     pairs_doc = {"version": "2.0.0", "checked": SNAP.get("schemasFetchedAt", SNAP["fetchedAt"])[:10], "pairs": pairs,

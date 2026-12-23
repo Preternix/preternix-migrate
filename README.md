@@ -2,6 +2,28 @@
 
 # preternix-migrate
 
+**4x to 30x cheaper on the ten jobs below. $0 start fee. No login or cookies.** One command finds the Actor IDs in your project and shows the bill before and after:
+
+```diff
+- client.actor("compass/crawler-google-places").call(run_input=run_input)
++ client.actor("tCSAxbHnQ5BBxJOFK").call(run_input=run_input)  # deepmine/google-maps-scraper
+```
+
+| Job | You use today | Change to | Starter | Business | Cheaper |
+|---|---|---|---:|---:|---:|
+| Google Maps places | `compass/crawler-google-places` | [`deepmine/google-maps-scraper`](https://apify.com/deepmine/google-maps-scraper) | $3.00 to **$0.07** | $1.50 to **$0.05** | **30x** |
+| Instagram posts | `apify/instagram-scraper` | [`deepmine/instagram-scraper`](https://apify.com/deepmine/instagram-scraper) | $2.30 to **$0.08** | $1.50 to **$0.08** | **18x** |
+| TikTok videos | `clockworks/tiktok-scraper` | [`deepmine/tiktok-scraper`](https://apify.com/deepmine/tiktok-scraper) | $3.00 to **$0.17** | $1.70 to **$0.15** | **11x** |
+| YouTube videos | `streamers/youtube-scraper` | [`deepmine/youtube-scraper`](https://apify.com/deepmine/youtube-scraper) | $3.00 to **$0.25** | $2.40 to **$0.19** | **11x** |
+| LinkedIn jobs | `curious_coder/linkedin-jobs-scraper` | [`deepmine/linkedin-jobs-search`](https://apify.com/deepmine/linkedin-jobs-search) | $1.00 to **$0.055** | $1.00 to **$0.049** | **18x** |
+| Facebook posts | `apify/facebook-posts-scraper` | [`deepmine/facebook-posts-scraper`](https://apify.com/deepmine/facebook-posts-scraper) | $4.00 to **$0.69** | $2.00 to **$0.49** | **4x** |
+| Facebook comments | `apify/facebook-comments-scraper` | [`deepmine/facebook-comments-scraper`](https://apify.com/deepmine/facebook-comments-scraper) | $2.00 to **$0.15** | $1.40 to **$0.12** | **11x** |
+| Meta Ad Library ads | `curious_coder/facebook-ads-library-scraper` | [`deepmine/meta-ad-library`](https://apify.com/deepmine/meta-ad-library) | $0.75 to **$0.13** | $0.75 to **$0.10** | **5x** |
+| Reddit posts | `automation-lab/reddit-scraper` | [`deepmine/reddit-scraper`](https://apify.com/deepmine/reddit-scraper) | $1.00 to **$0.07** | $0.60 to **$0.05** | **12x** |
+| Amazon products | `junglee/Amazon-crawler` | [`deepmine/amazon-scraper`](https://apify.com/deepmine/amazon-scraper) | $4.00 to **$0.25** | $3.00 to **$0.19** | **15x** |
+
+USD per 1,000 results, Apify Store list prices checked December 22, 2026. "Cheaper" is the smallest gap over the Free, Starter, Scale and Business plans, rounded down, before start fees and add-ons. All 20 supported Actors are in the [full table](#supported-actors-and-snapshot-prices).
+
 Find supported Apify Actor references in source files, n8n workflows and Make blueprints. Compare costs using the bundled Store snapshot, then preview which references will change. The scanner works offline and cannot resolve names assembled at runtime.
 
 The CLI supports 20 source Actors. It flags input options that need attention and provides a helper to map output columns. Check those mappings against sample rows before switching a pipeline.
@@ -49,7 +71,7 @@ Prices each Actor you use now against its Preternix drop-in, line by line:
 $ preternix-migrate estimate --actor compass/crawler-google-places --actor clockworks/tiktok-scraper --actor curious_coder/linkedin-jobs-scraper --monthly-rows 100000 --plan business
 Preternix switch estimate
 Plan: Business | 100,000 rows per Actor per month | 30 runs per month | add-ons: like-for-like
-Prices: live Apify Store list prices read 2026-12-22 01:58 UTC
+Prices: live Apify Store list prices read 2026-12-23 00:31 UTC
 
 1. compass/crawler-google-places -> deepmine/google-maps-scraper (Actor ID tCSAxbHnQ5BBxJOFK)
    Scraped place                                100,000 places at $1.50 per 1,000                 $150.00
@@ -189,7 +211,7 @@ print(rows[0]["likesCount"])
 
 ## Supported Actors and snapshot prices
 
-Base price per 1,000 results on the Apify Free and Business plans, read from the public Apify Store on December 21, 2026. Preternix Actors have no start fee and no add-on fees on these rows; see `estimate` for add-ons, start fees and the Starter and Scale plans.
+Base price per 1,000 results on the Apify Free and Business plans, read from the public Apify Store on December 22, 2026. Preternix Actors have no start fee and no add-on fees on these rows; see `estimate` for add-ons, start fees and the Starter and Scale plans.
 
 <!-- BEGIN SUPPORTED -->
 | Platform | Actor you use now | Preternix drop-in | Preternix Actor ID | Now, Free / Business | Preternix, Free / Business |
@@ -220,8 +242,8 @@ Google Search Results Scraper bills per results page ($4.50 Free and $1.80 Busin
 
 ## Where the numbers come from
 
-- **Prices and Actor IDs:** the public Apify Store API, read on December 21, 2026 (`data/live-snapshot.json`). These are list prices per event on each plan. Prices can change, so check each Actor's Store page before you switch.
-- **Input options and output columns:** each Actor's live input schema and dataset schema, read on December 17, 2026. Where an Actor publishes no dataset schema, `compat/pairs.json` says which source was used.
+- **Prices and Actor IDs:** the public Apify Store API, read on December 22, 2026 (`data/live-snapshot.json`). These are list prices per event on each plan. Prices can change, so check each Actor's Store page before you switch.
+- **Input options and output columns:** each Actor's live input schema and dataset schema, read on December 22, 2026. Where an Actor publishes no dataset schema, `compat/pairs.json` says which source was used.
 - **Platform usage:** Reddit Scraper Lite also bills Apify platform usage to you on top of its result price. `estimate` notes this; that usage is not included in its numbers.
 - **Free plan:** Apify includes $5 of usage credit a month. Each Actor's Store page lists its own Free plan limits.
 - **Refreshing the data:** `python3 tools/snapshot.py --fetch <dir>` (read-only requests) and `python3 tools/snapshot.py --from-raw <dir>`, then `python3 tools/build_data.py`, `python3 tools/embed_pairs.py` and `python3 tools/readme_tables.py`.

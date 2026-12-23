@@ -1,6 +1,6 @@
 {
  "version": "2.0.0",
- "checked": "2026-12-17",
+ "checked": "2026-12-23",
  "pairs": {
   "compass-crawler-google-places": {
    "rival": "compass/crawler-google-places",
@@ -377,7 +377,7 @@
     ]
    },
    "sources": {
-    "rivalColumns": "dataset schema fields of the live lukaskrivka/google-maps-with-contact-details build 0.0.504",
+    "rivalColumns": "dataset schema fields of the live lukaskrivka/google-maps-with-contact-details build 0.0.505",
     "ourColumns": "deepmine-mcp-server src/actors.json outputFields (last changed in commit 53743f6)"
    },
    "rivalId": "WnMxbsRLNbPeYL6ge",
@@ -468,7 +468,7 @@
     ]
    },
    "sources": {
-    "rivalColumns": "dataset schema fields of the live compass/google-maps-reviews-scraper build 0.0.576",
+    "rivalColumns": "dataset schema fields of the live compass/google-maps-reviews-scraper build 0.0.577",
     "ourColumns": "Actor source dataset schema, satellites/google-maps-reviews-scraper (commit 16419f1)"
    },
    "rivalId": "Xb8osYTtOjlsgI6k9",
@@ -884,8 +884,8 @@
     ]
    },
    "sources": {
-    "rivalColumns": "dataset schema fields of the live apify/instagram-profile-scraper build 0.0.734",
-    "ourColumns": "dataset schema fields of the live deepmine/instagram-profile-scraper build 0.24.5"
+    "rivalColumns": "dataset schema fields of the live apify/instagram-profile-scraper build 0.0.739",
+    "ourColumns": "dataset schema fields of the live deepmine/instagram-profile-scraper build 0.29.1"
    },
    "rivalId": "dSCLg0C3YEZ83HzYX",
    "oursId": "1KZWzXLQKCUEM7zyC"
@@ -1492,7 +1492,7 @@
    },
    "sources": {
     "rivalColumns": "dataset view columns of the live xmolodtsov/tiktok-search-scraper build 0.1.61",
-    "ourColumns": "dataset schema fields of the live deepmine/tiktok-search-api build 1.28.4"
+    "ourColumns": "dataset schema fields of the live deepmine/tiktok-search-api build 1.34.3"
    },
    "rivalId": "9ClZjZnyfJM6H05Uf",
    "oursId": "1SpIR6vF0cL8oUfaU"
@@ -1764,7 +1764,7 @@
    },
    "sources": {
     "rivalColumns": "dataset schema fields of the live pintostudio/youtube-transcript-scraper build 1.0.63",
-    "ourColumns": "dataset schema fields of the live deepmine/youtube-transcript-scraper build 0.14.1"
+    "ourColumns": "dataset schema fields of the live deepmine/youtube-transcript-scraper build 0.19.1"
    },
    "rivalId": "faVsWy9VTSNVIhWpR",
    "oursId": "OWaOXhgz5ctv4lyHA"
@@ -2815,8 +2815,8 @@
     "notAvailable": []
    },
    "sources": {
-    "rivalColumns": "dataset schema fields of the live apify/facebook-posts-scraper build 0.0.439",
-    "ourColumns": "dataset schema fields of the live deepmine/facebook-posts-scraper build 1.28.2"
+    "rivalColumns": "dataset schema fields of the live apify/facebook-posts-scraper build 0.0.442",
+    "ourColumns": "dataset schema fields of the live deepmine/facebook-posts-scraper build 1.31.2"
    },
    "rivalId": "KoJrdxJCTtpon81KY",
    "oursId": "XGivOUAkUfVQgA5h9"
@@ -2869,8 +2869,8 @@
     ]
    },
    "sources": {
-    "rivalColumns": "dataset schema fields of the live apify/facebook-comments-scraper build 0.0.409",
-    "ourColumns": "dataset schema fields of the live deepmine/facebook-comments-scraper build 0.10.2"
+    "rivalColumns": "dataset schema fields of the live apify/facebook-comments-scraper build 0.0.412",
+    "ourColumns": "dataset schema fields of the live deepmine/facebook-comments-scraper build 0.16.2"
    },
    "rivalId": "us5srxAYnsrkgUv2v",
    "oursId": "zr30S8WDFvgRPbIBF"
@@ -3008,7 +3008,7 @@
    },
    "sources": {
     "rivalColumns": "dataset view columns of the live curious_coder/facebook-ads-library-scraper build 2.7.30",
-    "ourColumns": "dataset schema fields of the live deepmine/meta-ad-library build 0.15.5"
+    "ourColumns": "dataset schema fields of the live deepmine/meta-ad-library build 0.16.5"
    },
    "rivalId": "XtaWFhbtfxyzqrFmd",
    "oursId": "wzZZyjZ3cBiGxpCix"
@@ -3229,7 +3229,12 @@
      "price-desc",
      "avg-review",
      "newest",
-     "best-sellers"
+     "best-sellers",
+     "relevance",
+     "price-low-to-high",
+     "price-high-to-low",
+     "avg-customer-review",
+     "newest-arrivals"
     ]
    },
    "includeSponsored": {
@@ -3266,6 +3271,9 @@
    "maxProductVariantsAsSeparateResults": {
     "type": "integer",
     "min": 0
+   },
+   "outputFormat": {
+    "type": "string"
    },
    "proxyConfiguration": {
     "type": "object"
@@ -3425,6 +3433,16 @@
    },
    "reviewsFilterString": {
     "type": "string"
+   },
+   "reviewsMaxStars": {
+    "type": "integer",
+    "min": 0,
+    "max": 5
+   },
+   "reviewsMinStars": {
+    "type": "integer",
+    "min": 0,
+    "max": 5
    },
    "searchStringsArray": {
     "type": "array"
@@ -3827,6 +3845,9 @@
      "exact"
     ]
    },
+   "outputFormat": {
+    "type": "string"
+   },
    "query": {
     "type": "string"
    },
@@ -3913,6 +3934,9 @@
    }
   },
   "deepmine/linkedin-jobs-search": {
+   "searchUrls": {
+    "type": "array"
+   },
    "keywords": {
     "type": "string"
    },
@@ -3946,14 +3970,13 @@
    "includeCompanyDetails": {
     "type": "boolean"
    },
-   "searchUrls": {
-    "type": "array"
-   },
    "sortBy": {
     "type": "string",
     "enum": [
      "relevance",
-     "newest"
+     "newest",
+     "relevant",
+     "recent"
     ]
    },
    "employmentTypes": {
@@ -3977,7 +4000,13 @@
      "Mid-Senior level",
      "Director",
      "Executive",
-     "Not Applicable"
+     "Not Applicable",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
     ]
    },
    "workplaceTypes": {
@@ -4063,11 +4092,25 @@
    "geoId": {
     "type": "string"
    },
+   "outputCompatibility": {
+    "type": "string",
+    "enum": [
+     "auto",
+     "native",
+     "curious_coder",
+     "valig",
+     "bebity",
+     "kaix"
+    ]
+   },
    "proxyConfiguration": {
     "type": "object"
    }
   },
   "deepmine/meta-ad-library": {
+   "startUrls": {
+    "type": "array"
+   },
    "searchQueries": {
     "type": "array"
    },
@@ -4098,9 +4141,6 @@
    },
    "onlyTotal": {
     "type": "boolean"
-   },
-   "startUrls": {
-    "type": "array"
    },
    "adIds": {
     "type": "array"
@@ -4143,8 +4183,14 @@
    "dateTo": {
     "type": "string"
    },
+   "outputFormat": {
+    "type": "string"
+   },
    "proxyConfiguration": {
     "type": "object"
+   },
+   "monitorHistoryStore": {
+    "type": "string"
    }
   },
   "deepmine/reddit-api": {
@@ -4299,12 +4345,21 @@
     "type": "integer",
     "min": 1
    },
+   "maxItemsPerSource": {
+    "type": "integer",
+    "min": 1,
+    "max": 100000
+   },
+   "includeComments": {
+    "type": "boolean"
+   },
    "subreddits": {
     "type": "array"
    },
    "sort": {
     "type": "string",
     "enum": [
+     "",
      "hot",
      "new",
      "top",
@@ -4381,9 +4436,6 @@
    "maximizeCoverage": {
     "type": "boolean"
    },
-   "includeComments": {
-    "type": "boolean"
-   },
    "maxCommentsPerPost": {
     "type": "integer",
     "min": 1,
@@ -4402,7 +4454,8 @@
      "new",
      "controversial",
      "old",
-     "qa"
+     "qa",
+     "best"
     ]
    },
    "nestedComments": {
@@ -4463,11 +4516,6 @@
    "includeLeadIntent": {
     "type": "boolean"
    },
-   "maxItemsPerSource": {
-    "type": "integer",
-    "min": 1,
-    "max": 100000
-   },
    "fastMode": {
     "type": "boolean"
    },
@@ -4483,7 +4531,11 @@
      "standard",
      "rag_markdown",
      "default",
-     "jsonl-finetune"
+     "jsonl-finetune",
+     "auto",
+     "native",
+     "trudax",
+     "rag-markdown"
     ]
    },
    "includeCommunityRules": {
@@ -4545,6 +4597,17 @@
    "excludePinnedPosts": {
     "type": "boolean"
    },
+   "hashtags": {
+    "type": "array"
+   },
+   "videosPerHashtag": {
+    "type": "integer",
+    "min": 1
+   },
+   "maxItems": {
+    "type": "integer",
+    "min": 0
+   },
    "proxyConfiguration": {
     "type": "object"
    }
@@ -4572,6 +4635,9 @@
    "resultsPerInput": {
     "type": "integer",
     "min": 1
+   },
+   "includeSubtitles": {
+    "type": "boolean"
    },
    "postedAfter": {
     "type": "string"
@@ -4631,9 +4697,6 @@
     "min": 0
    },
    "uniqueAuthors": {
-    "type": "boolean"
-   },
-   "includeSubtitles": {
     "type": "boolean"
    },
    "maxCommentsPerVideo": {
@@ -5004,5 +5067,5 @@
    }
   }
  },
- "schemasChecked": "Live default builds read on 2026-12-17"
+ "schemasChecked": "Live default builds read on 2026-12-23"
 }
