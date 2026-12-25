@@ -1,6 +1,6 @@
 {
  "version": "2.0.0",
- "checked": "2026-12-23",
+ "checked": "2026-12-25",
  "pairs": {
   "compass-crawler-google-places": {
    "rival": "compass/crawler-google-places",
@@ -1492,7 +1492,7 @@
    },
    "sources": {
     "rivalColumns": "dataset view columns of the live xmolodtsov/tiktok-search-scraper build 0.1.61",
-    "ourColumns": "dataset schema fields of the live deepmine/tiktok-search-api build 1.34.3"
+    "ourColumns": "dataset schema fields of the live deepmine/tiktok-search-api build 1.35.2"
    },
    "rivalId": "9ClZjZnyfJM6H05Uf",
    "oursId": "1SpIR6vF0cL8oUfaU"
@@ -2816,7 +2816,7 @@
    },
    "sources": {
     "rivalColumns": "dataset schema fields of the live apify/facebook-posts-scraper build 0.0.442",
-    "ourColumns": "dataset schema fields of the live deepmine/facebook-posts-scraper build 1.31.2"
+    "ourColumns": "dataset schema fields of the live deepmine/facebook-posts-scraper build 1.32.1"
    },
    "rivalId": "KoJrdxJCTtpon81KY",
    "oursId": "XGivOUAkUfVQgA5h9"
@@ -4610,6 +4610,9 @@
    },
    "proxyConfiguration": {
     "type": "object"
+   },
+   "outputFormat": {
+    "type": "string"
    }
   },
   "deepmine/tiktok-scraper": {
@@ -5067,5 +5070,5 @@
    }
   }
  },
- "schemasChecked": "Live default builds read on 2026-12-23"
+ "schemasChecked": "Live default builds read on 2026-12-25"
 }

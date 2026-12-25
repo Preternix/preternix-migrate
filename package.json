@@ -1,6 +1,6 @@
 {
   "name": "preternix-migrate",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "Scan code and workflows for Apify Actor references, compare costs using bundled Store prices and preview changes to Actor IDs and output columns offline.",
   "type": "module",
   "types": "./lib/index.d.mts",
